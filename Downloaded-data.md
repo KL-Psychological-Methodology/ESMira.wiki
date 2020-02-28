@@ -30,7 +30,7 @@ The study group the data belongs to (can be empty if the data does not belong to
 
 #### event_type
 The type of event.
-See [](Study-administration.md#Events) for more information on events.
+See [](Study-administration#Events) for more information on events.
 
 #### timezone
 The timezone of the participant. Please note that this value is provided by the phone (or browser). This means that the timezone can be provided in different formats. This value will be empty when data was created by using the no-JavaScript fallback version of the web interface.

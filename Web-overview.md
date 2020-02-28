@@ -1,22 +1,21 @@
-The web page serves as a configuration tool meant for the researcher to create, change and oversee studies.
+The web interface serves as a configuration tool meant for researchers to create, change and oversee studies.
 Also, participants can fill out questionnaires directly on the web page by using a browser without using the ESMira smartphone app.
 
-It is optimized for smartphone and desktop browser alike and filling out questionnaires even works in very old browsers with or without JavaScript enabled.
+The web interface is optimized for smartphone and desktop browser alike and filling out questionnaires even works in very old browsers with or without JavaScript enabled.
 
 ## For participants
 Participants can use the web page for filling out questionnaires or view public statistics for studies. For filling out questionnaires even very outdated browser should work fine.
-When a questionnaire was filled out over the web interface, in the data file the column _app_type_ (see [Downloaded data](Downloaded-data.md#app_type)) is set to "Web" or, when the participant had JavaScript disabled, to "Web NOJS".
-Cookies are used to store the participants user id and to restore a questionnaire when it was closed prematurely. Though recommended for usability, the web page works fine without cookies.
-JavaScript is mainly used for aiding the design of the web page but is not needed for filling out the questionnaire. However the Visual Analogue Scale looks and behaves slightly different when JavaScript is not enabled (see [Visual analogue scale](Study-administration.md#Visual analogue scale)).
-In order to view public statistics JavaScript needs to be enabled. 
+When a questionnaire was filled out using the web interface, the column _app_type_ in the data file (see [Downloaded data](Downloaded-data#app_type)) is set to "Web" or, when the participant had JavaScript disabled, to "Web NOJS".
+Cookies are only used to store the participants user id, to restore a questionnaire when it was closed prematurely and to provide functionality for the dynamic item (see [Dynamic item](Study-administration#Dynamic item)).
+JavaScript is mainly used for aiding the design of the web page but is not needed for filling out the questionnaire. However the Visual Analogue Scale looks and behaves slightly different when JavaScript is not enabled (see [Visual analogue scale](Study-administration#Visual analogue scale)).
+Also, in order to view public statistics JavaScript needs to be enabled. 
 
 
 
 
 ## For researchers
 At the top right of the page, researchers can get access to the administration interface by pressing the "[Admin]" button.
-To use the administration interface, a fairly modern browser (not older than 2009) with enabled JavaScript and Cookies is needed.
-When logged in, depending on the permissions of the account, a lot of additional options for administrating and creating studies will be available.
+To use the administration interface a fairly modern browser (not older than 2009) that has JavaScript and Cookies enabled is needed.
 
 
 ### The navigation menu
@@ -26,12 +25,12 @@ The top right "[Admin]"-Button will be changed into a "[Menu]"-button which will
 
 
 #### Studies
-Shows a list of all studies on the server. Depending on the permissions of the logged in account, it is possible to change studies or create new studies.
+Shows a list of all studies on the server. Depending on the permissions of the account, it is possible to change studies or create new studies.
 To create a new study, an account needs to have "admin" permissions.
-More information in [Study administration](Study-administration.md).
+More information in [Study administration](Study-administration).
 
 #### Reports
-This option is available when an account has "admin" permissions (see [User](#User)).
+This option is available when the account has "admin" permissions (see [User](#User)).
 Users can send error reports from inside the app. These reports can either be directed to the app developer or to the regarding server of a specific study. If error reports were directed at your study, they will be listed here.
 
 #### User

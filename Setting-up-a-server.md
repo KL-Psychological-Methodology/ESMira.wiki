@@ -1,6 +1,6 @@
-ESMira is meant to be set up very quickly and without much technical knowledge required.
+ESMira is meant to be set up very easily and without much technical knowledge required.
 
-In order to run the ESMira server, you need a server with at least PHP 5.4 and need to be able to copy files onto its filesystem (for example over FTP ).
+In order to run the ESMira server, your server needs at least PHP 5.4 and you need to be able to copy files onto its filesystem (for example over FTP).
 
 First, copy all files and folders from XXX to the location you want to run your ESMira server.
 You should have the following file structure:
@@ -33,6 +33,6 @@ Then provide your username and password. Make sure that the password is secure b
 **Important**: Please make sure to remember your admin password. There is no (easy) way to retrieve it afterwards.
 
 
-Your own ESMira server should be set up successfully!
+Your own ESMira server should now be set up successfully!
 
-Next you should read [Web Overview](Web-Overview.md) and [Study administration](Study-administration.md).
+Next, you should read [Web Overview](Web-overview) and [Study administration](Study-administration).

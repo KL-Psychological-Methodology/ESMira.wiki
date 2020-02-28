@@ -1,19 +1,19 @@
 ## General study settings
-After selecting a study, when you are logged in and your account has either "admin" permissions or "change" permissions for the respective study (see [User](Web-Overview.md#User)), several new options will appear:
+After selecting a study, when you are logged in and your account has either "admin" permissions or "change" permissions for the respective study (see [User](Web-overview#User)), several new options will appear:
 
 [[/images/study.png]]
 
 ### [1] Show data
 Data can either be downloaded (in CSV format, separated by semicolon), listed inside the browser or used to calculate different kinds of charts.
 When viewing data with the browser, columns can be filtered by value by clicking on the header and choosing which values should be visible.
-Read [Downloaded data](Downloaded-data.md) for more information about the data itself.
+Read [Downloaded data](Downloaded-data) for more information about the data itself.
 
 
 ### [2] Send message
 This option is meant to send a message to all current participants. It can take up to 12 hours until participants receive the message. When they do, a dialog will be opened on their phone. Note, that participants who join the study after the message has been saved, will also receive it. When the message is removed, it will not be shown to any participant anymore.
 
 ### [3] Version
-The current version of the study. This number will be increased when the study is changed and the publish button is pressed (see [Saving-a-study](Web-Overview.md#Saving-a-study)).
+The current version of the study. This number will be increased when the study is changed and the publish button is pressed (see [Saving-a-study](Web-overview#Saving-a-study)).
 
 ### [4] Visibility
 Set where and if the study is listed for participants. When the study is not published, it will neither show up in the web interface nor in the smartphone.
@@ -25,7 +25,7 @@ You can set one or several access keys which need to be provided first by partic
 Change general information about the study.
 
 ### [7] QR code and urls
-When using ESMira on the smartphone, participants need to enter the correct credentials to find your study. One way would be to enter them manually or scanning a QR code with the app (see [App Overview](App-Overview.md#Joining a study)).
+When using ESMira on the smartphone, participants need to enter the correct credentials to find your study. One way would be to enter them manually or scanning a QR code with the app (see [App Overview](App-overview#Joining a study)).
 The listed urls lead directly to the web interface of the current study.
 When the QR code is scanned within the ESMira smartphone app, the participation screen of respective study will automatically opened.
 When scanned with a regular QR scanner, it will link to the web version of the study. You can select if it should link to the list of questionnaires or directly to a specific questionnaire. 
@@ -66,13 +66,16 @@ The following item types are available:
 #### Simple text view
 A predefined text in the questionnaire. No variable will be created for this item type.
 
+#### Dynamic item
+Shows a text which changes every time the questionnaire was completed. All items have to be shown before they are able to be repeated.
+
 #### Likert scale
 A basic Likert scale with a predefined number of responses.
 
 #### Visual analogue scale
 A scale representing 0 to 100 from left to right.
 Normally, the scale will initially be empty and when clicked a thumb will appear at the clicked position. 
-But because of technical restrictions, when the user has JavaScript disabled, the thumb will initially be positioned at position 50.
+But because of technical restrictions in the Web interface, when the user has JavaScript disabled, the thumb will initially be positioned at position 50.
 Also, when the user has skipped this item 50 will be saved instead of a missing when the user has JavaScript disabled. 
 
 #### Number input
@@ -90,6 +93,8 @@ A list where the user can choose one item out of list of predefined options. The
 #### List - multiple choice
 A list where the user can choose several item out of list of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems.
 
+#### Video
+Shows an embedded video. The return value will be 1 the video was loaded successfully. Otherwise it will be 0. Example for a Youtube video: "https://www.youtube.com/embed/XXXX".
 
 ## [2] Changing triggers
 Triggers are a way to have the smartphone app react in a timely fashion or react to certain events. Each trigger consists of at least one action and at least one schedule or event which will trigger all actions of the trigger.
@@ -99,7 +104,7 @@ Schedules define a specific time when the actions of a trigger should be execute
 The points in time can either set to a static time of day, or can be random. A random point in time chooses one or more (depending on its frequency) times of day in between the provided Start Time and End Time.
 
 When the containing group reaches its end date or its respecitve period ended (see [Visibility](#Visibility)), or the whole study is not active anymore, the schedule stops repeating itself.
-On some phones the backgroundtasks responsible for timebased notifications are restricted. Read [When notifications are not working](App-Overview.md#When notifications are not working) for more information.
+On some phones the backgroundtasks responsible for timebased notifications are restricted. Read [When notifications are not working](App-overview#When notifications are not working) for more information.
 
 ### Events
 There are several in app events that can initiate a trigger. Note that only events concerning the same study are checked. For each event you can provide a delay which defines the waiting time until the actions should be executed after the event has occurred. The following events are possible:
@@ -126,7 +131,7 @@ When a reminder for a notification was created.
 When a message on screen was created.
 
 #### study_message
-When a study message (a message that can be sent to all participants over the web interface. See [Send message](Study-administration.md#[2]-Send-message)) was displayed.
+When a study message (a message that can be sent to all participants over the web interface. See [Send message](Study-administration#[2]-Send-message)) was displayed.
 
 #### schedule_changed
 When the participant changed the schedule of the study.

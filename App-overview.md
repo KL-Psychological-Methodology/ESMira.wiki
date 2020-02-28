@@ -11,7 +11,7 @@ All data collected by a study is stored on the phone. ESMira tries to upload new
 
 This screen will be automatically opened when the app is started for the first time.
 
-Participants can either enter the server url manually or can use the app to scan a QR-code that has been created by the web interface (see [QR code and urls](Study-administration.md#[7]-QR-code-and-urls)).
+Participants can either enter the server url manually or can use the app to scan a QR-code that has been created by the web interface (see [QR code and urls](Study-administration#[7]-QR-code-and-urls)).
 In order to use the inbuilt QR-scanner, ESMira needs permission to access the phones camera.
 
 
@@ -24,10 +24,10 @@ The navigation at the bottom leads to (1) a list of all currently available ques
 In this screen all joined studies and their questionnaires that can be filled out at the moment are listed (depending on the study and / or group settings, date or time of day).
 
 ### Statistics
-This screen can only be accessed when at least one study has statistics enabled (see [Change statistics](Study-administration.md#[8]-Change-statistics)). For each study there can be public and personal statistics. Personal statistics are only calculated with collected data on the phone and are only available inside the ESMira app.
+This screen can only be accessed when at least one study has statistics enabled (see [Change statistics](Study-administration#[8]-Change-statistics)). For each study there can be public and personal statistics. Personal statistics are only calculated with collected data on the phone and are only available inside the ESMira app.
 
 ### Settings
-If a study uses timed notifications, the schedules for its notifications can be changed (if enabled, see [Schedules](Study-administration.md#Schedules)). There is also an option to manually check for updates for joined studies (ESMira automatically checks for updates every 12 hours). Manual data synchronisation can be triggered as well (this is done immediately when new data is saved and, when automatic synchronisations fails, again after 3 hours until the upload succeeds).
+If a study uses timed notifications, the schedules for its notifications can be changed (if enabled, see [Schedules](Study-administration#Schedules)). There is also an option to manually check for updates for joined studies (ESMira automatically checks for updates every 12 hours). Manual data synchronisation can be triggered as well (this is done immediately when new data is saved and, when automatic synchronisations fails, again after 3 hours until the upload succeeds).
 There is also an option to send a bug report to either the app developer or the server address of a joined study. The bug report consists of log information which are normally stored only on the phone itself. No study data is added to a bug report.
 
 Displayed at the bottom is the randomly created user id, which is saved with every dataset.
@@ -38,7 +38,7 @@ Displayed at the bottom is the randomly created user id, which is saved with eve
 In most cases this is caused by specific phone models.
 Some devices (mainly cheaper ones, mostly from manufactures like Huawei, Sasmung, Oppo, Xiaomi, Meizu, ...) have their own battery saving settings which will close apps without any warning making them unable to issue notifications anymore. When joining a study, ESMira checks the phone model and asks the user to add an exception for ESMira. But it is very likely that not all phone models that need additional settings have been programed into ESMira. Also, there is no way to check if the user actually changed the settings accordingly.
 
-In other cases the user just did not notice the notification. You can check if ESMira issued a "notification" event in the event.csv (see [Downloaded data](Downloaded-data.md#event_type)) at the appropriate times.
+In other cases the user just did not notice the notification. You can check if ESMira issued a "notification" event in the event.csv (see [Downloaded data](Downloaded-data#event_type)) at the appropriate times.
 
 ## Permissions
 
