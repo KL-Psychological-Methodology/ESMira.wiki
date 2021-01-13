@@ -3,6 +3,7 @@
 ESMira is designed to be set up with very little knowledge and low requirements.
 The smartphone app itself is not bound to any webserver. This means that you can use an existing app from the AppStore:
 * [ESMira in Google Play](https://play.google.com/store/apps/details?id=at.jodlidev.esmira)
+* [ESMira in the Apple Store](https://apps.apple.com/gb/app/esmira/id1538774594)
 
 To set up you own server (where data of your participants will be transferred to), follow this [step by step tutorial](Setting-up-a-server).
 
