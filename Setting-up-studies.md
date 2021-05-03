@@ -22,7 +22,7 @@ Change various descriptive settings of the story. These include:
 
 **Instructions after joining (can be left empty)**: In the app, these instructions will be shown right after joining the study. They will not be shown in the web version.
 
-**Additional app installations instructions (Web version)**: A (HTML)-Text which is shown in the [App Install instructions](Public-features.md#XXX).
+**Additional app installations instructions (Web version)**: A (HTML)-Text which is shown in the [App Install instructions](Public-features#app-install-instructions).
 
 **Instructions for choosing a username**: In the Web version, participants can choose their own username (in the app, a random username is generated automatically). These instructions are shown in the Web version when creating a username.
 
@@ -64,7 +64,7 @@ Most items can be set to forced choice (by ticking "Must be filled out") and can
 **Visual analogue scale**: A scale representing 0 to 100 from left to right.
 If no default value is used, the scale will initially be empty and when clicked a thumb will appear at the clicked position.
 
-> **Note**: Be aware that the visual analogue scale behaves slightly different in the web version when the participant has JavaScript disabled (see [Public features](Public-features.md#questionnaires))
+> **Note**: Be aware that the visual analogue scale behaves slightly different in the web version when the participant has JavaScript disabled (see [Public features](Public-features#questionnaires))
 
 **List - single choice**: A list where the user can choose **one item** out of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems. The item that was chosen will be saved as text in the data file.
 
@@ -99,7 +99,7 @@ By setting an end date or runtime expiration you can control for how long a ques
 Trigger will either be executed by [events](#events) ("**Add event**") or on a [recurring basis](#schedules) ("**Add schedule**").
 When executed, all actions that have been created for the trigger will be carried out.
 
-> **Note**: Android and iOS behave slightly different when dealing with timed actions (either events with a timeout or schedules). See [Difference between Android and iOS](App-overview.md#timed-actions) 
+> **Note**: Android and iOS behave slightly different when dealing with timed actions (either events with a timeout or schedules). See [Difference between Android and iOS](App-overview#timed-actions) 
 
 
 ### Actions
@@ -110,7 +110,7 @@ These types of actions are possible:
 
 **Invitation to questionnaire using a notification**: Creates a clickable notification. When clicked, the notification will open the corresponding questionnaire.
 
-**Message to participant**: Sends a message to the participant using the [Message system](Anonymous-messages.md).
+**Message to participant**: Sends a message to the participant using the [Message system](Anonymous-messages).
 
 **Simple notification**: Creates a simple notification that is not clickable.
 
@@ -126,7 +126,7 @@ When set to **random**, you have to provide a start and end time (which span the
 If you set a frequency greater than 1, you can also make sure, that the randomly chosen times can not be closer together than the minimal interval by changing "Shortest interval".
 Another option when set to **random** is to set "Fixed" to "On". This will "fix" the points in time for the rest of the study after they have been randomly chosen.
 
-> **Note**: On some (Android-) phones the backgroundtasks responsible for timebased notifications are restricted. Read [When notifications are not working](App-overview.md#when-notifications-are-not-working) for more information.
+> **Note**: On some (Android-) phones the backgroundtasks responsible for timebased notifications are restricted. Read [When notifications are not working](App-overview#when-notifications-are-not-working) for more information.
 
 
 ### Events
@@ -140,15 +140,15 @@ For each event you can provide a delay which defines the waiting time until the 
 
 The following events are possible:
 
-**actions_executed**: When the actions of a trigger are executed (Only created in iOS. See [Differences between Android and iOS](App-overview.md#time-of-execution)).
+**actions_executed**: When the actions of a trigger are executed (Only created in iOS. See [Differences between Android and iOS](App-overview#time-of-execution)).
 
-**invitation**: When a notification, that leads to a questionnaire, was created (only created in Android. See [Differences between Android and iOS](App-overview.md#time-of-execution)).
+**invitation**: When a notification, that leads to a questionnaire, was created (only created in Android. See [Differences between Android and iOS](App-overview#time-of-execution)).
 
 **invitation_missed**: When an invitation to a questionnaire was missed.
 
 **joined**: When the study was joined.
 
-**message**: When a message was sent as an action for a trigger (only created in Android. See [Differences between Android and iOS](App-overview.md#time-of-execution)).
+**message**: When a message was sent as an action for a trigger (only created in Android. See [Differences between Android and iOS](App-overview#time-of-execution)).
 
 **quit**: When the study was left.
 
@@ -156,13 +156,13 @@ The following events are possible:
 
 **rejoined**: When the study was joined and there are still old statistics for this study saved in the app.
 
-**reminder**: When a reminder for an invitation was issued (only created in Android. See [Differences between Android and iOS](App-overview.md#time-of-execution)).
+**reminder**: When a reminder for an invitation was issued (only created in Android. See [Differences between Android and iOS](App-overview#time-of-execution)).
 
 **schedule_changed**: When the participant changed the schedule of the study.
 
 **statistics_viewed**: When the participant viewed the statistics.
 
-**study_message**: When a study message (a message that can be sent to participants over the web interface. See [Send message](Anonymous-messages.md#sending-messages)) was displayed.
+**study_message**: When a study message (a message that can be sent to participants over the web interface. See [Send message](Anonymous-messages#sending-messages)) was displayed.
 
 **study_updated**: When the study was updated.
 
@@ -170,12 +170,12 @@ The following events are possible:
 
 ## Create charts
 
-Charts can be used to give your participants feedback and also for you to have live statistics on the web interface (See [Show data or statistics](Show-data-or-statistics.md)).
+Charts can be used to give your participants feedback and also for you to have live statistics on the web interface (See [Show data or statistics](Show-data-or-statistics)).
 Charts can either be calculated **using all participants' data** or individually by only **using data from one participant**.
 
-Charts using all participants' data are publicly visible (in the app and also in the Web Interface. See [Public features](Public-features.md#show-statistics-from-studies)). Data for these charts are collected on the server using data from all participants in a study.
+Charts using all participants' data are publicly visible (in the app and also in the Web Interface. See [Public features](Public-features#show-statistics-from-studies)). Data for these charts are collected on the server using data from all participants in a study.
 
-Individual charts are only available for participants using the Android or iOS app and are only visible for them only (as well as in the [Data section](Show-data-or-statistics.md#participant)). Only data from the individual participant is used for these charts.
+Individual charts are only available for participants using the Android or iOS app and are only visible for them only (as well as in the [Data section](Show-data-or-statistics#participant)). Only data from the individual participant is used for these charts.
 
 
 ### Configuring a chart

@@ -10,7 +10,7 @@ You can find ESMira in the App store here:
 
 When opening ESMira for the first time, a welcome screen will guide the user through the process of finding their study. Later on, they can join other studies by selecting "join a study" at the bottom left in the "questionnaires" tab.
 
-Participants can either can a QR-code that has been created over the web interface (see [Publication, Links & QR code](Setting-up-studies.md#publication-links--qr-code)) or provide the study details manually. When not using a QR code, a server can be selected from a list or typed in manually (by selecting "Enter manually").
+Participants can either can a QR-code that has been created over the web interface (see [Publication, Links & QR code](Setting-up-studies#publication-links--qr-code)) or provide the study details manually. When not using a QR code, a server can be selected from a list or typed in manually (by selecting "Enter manually").
 
 ## Main screen
 [[/images/android_main-en.png]]
@@ -22,14 +22,14 @@ In this screen, all questionnaires, that can be filled out at the moment, are li
 
 ### Statistics
 For each study public and personal statistics are available (if defined). Personal statistics are only calculated with collected data on the phone and are only available inside the ESMira app.
-This screen is only visible, when at least one study has statistics enabled (see [Change statistics](Setting-up-studies.md#create-charts)).
+This screen is only visible, when at least one study has statistics enabled (see [Change statistics](Setting-up-studies#create-charts)).
 
 ### Messages
 Here, users can send messages to the researcher (if enabled) and view messages that were sent to them. 
-This screen is only visible, when participants are allows writing messages (see [Study settings](Setting-up-studies.md#study-settings)) or when a message was sent to the user.
+This screen is only visible, when participants are allows writing messages (see [Study settings](Setting-up-studies#study-settings)) or when a message was sent to the user.
 
 ### Settings
-In the settings, users can change the schedules of timed actions (if enabled see [Schedules](Setting-up-studies.md#schedules)). If there are no schedules that can be changed, this option is grayed out.
+In the settings, users can change the schedules of timed actions (if enabled see [Schedules](Setting-up-studies#schedules)). If there are no schedules that can be changed, this option is grayed out.
 The options "Update studies" and "Sync now" are mainly for debugging because studies are automatically synced and updated when the app is started. 
 The bug report consists of log information which are normally stored only on the phone itself and will only be sent to the developer of ESMira. No study data is added to a bug report.
 
@@ -40,11 +40,11 @@ Displayed at the bottom is the randomly created user id, which is saved with eve
 Most of the crucial code is shared between the Android and iOS app but there are some notable differences:
 
 ### Timed actions
-All timed actions (either [events](Setting-up-studies.md#events) with a timeout or [schedules](Setting-up-studies.md#schedules) are very limited in iOS which leads to some restrictions:
+All timed actions (either [events](Setting-up-studies#events) with a timeout or [schedules](Setting-up-studies#schedules) are very limited in iOS which leads to some restrictions:
 
 #### Time of execution
 In Android, notifications and other actions can be executed at specific times.
-In iOS, only notifications are scheduled at the correct time. Other actions (e.g. sending a message to the user) are executed only after the user opens the ESMira app or taps the notification. Because of this limitation, the iOS app has an additional [actions_executed](Setting-up-studies.md#events) event which marks when the user has reacted to the notification. Additionally, the [events](Setting-up-studies.md#events) "invitation", "message" or "reminder" are not created in iOS.
+In iOS, only notifications are scheduled at the correct time. Other actions (e.g. sending a message to the user) are executed only after the user opens the ESMira app or taps the notification. Because of this limitation, the iOS app has an additional [actions_executed](Setting-up-studies#events) event which marks when the user has reacted to the notification. Additionally, the [events](Setting-up-studies#events) "invitation", "message" or "reminder" are not created in iOS.
 
 #### Number of scheduled actions
 Only a limited amount of actions can be appointed in iOS. Because of this restriction, only schedules for the next 4 days are appointed (if the times between schedules is longer than 4 days, only the next date is appointed). Everytime the user opens ESMira, the next days are refreshed and new actions are appointed if needed. Because of that, schedules will eventually stop being appointed if the user has not used ESMira.

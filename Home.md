@@ -1,6 +1,6 @@
 ## ESMira for participants
 
-To read about publicly available features of an ESMira server (for example the Web interface for completing questionnaires in the browser) read [Public features](Public-features.md).
+To read about publicly available features of an ESMira server (for example the Web interface for completing questionnaires in the browser) read [Public features](Public-features).
 
 ## Getting started:
 
@@ -15,14 +15,14 @@ Next, you should read more about the admin panel.
 
 ## Admin panel
 
-To get accustomed to the admin panel and read about its capabilities read [The admin panel](The-admin-panel.md).
+To get accustomed to the admin panel and read about its capabilities read [The admin panel](The-admin-panel).
 
 
 ## App overview
 
-To get more information about the ESMira apps (Android and iOS) read [App-overview](App-overview.md)
+To get more information about the ESMira apps (Android and iOS) read [App-overview](App-overview)
 
 
 ## How to help
 
-Do you want to help to translate ESMira? Are you missing a feature or want to help to develop ESMira? Read more in [Help development](Help-development.md)
+Do you want to help to translate ESMira? Are you missing a feature or want to help to develop ESMira? Read more in [Help development](Help-development)

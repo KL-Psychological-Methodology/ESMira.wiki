@@ -47,4 +47,4 @@ Follow the instructions and provide a username and password. Make sure that the 
 
 Your own ESMira server should now be set up successfully!
 
-Next, you should read more about [the admin panel](The-admin-panel.md).
+Next, you should read more about [the admin panel](The-admin-panel).

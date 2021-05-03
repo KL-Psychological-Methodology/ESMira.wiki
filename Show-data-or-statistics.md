@@ -27,7 +27,7 @@ When viewed in the web viewer, this value is displayed in a readable date-time f
 
 **uploaded_formatted**: The same value as "uploaded" but formatted in a readable date-time format. When viewed in the web viewer, this column is hidden.
 
-**app_type**: The type of app that was used for sending this event. Possible values are "Android", "Android_dev", "Android_wasDev", "iOS", "iOS_dev", "iOS_wasDev", "Web", "Web-NOJS" (the fallback web version that does not use JavaScript). "XXX_dev" is saved when the [developer mode](Help-development.md#developer-mode) is enabled. "XXX_wasDev" is saved when [developer mode](Help-development.md#developer-mode) was enabled in the past.
+**app_type**: The type of app that was used for sending this event. Possible values are "Android", "Android_dev", "Android_wasDev", "iOS", "iOS_dev", "iOS_wasDev", "Web", "Web-NOJS" (the fallback web version that does not use JavaScript). "XXX_dev" is saved when the [developer mode](Help-development#developer-mode) is enabled. "XXX_wasDev" is saved when [developer mode](Help-development#developer-mode) was enabled in the past.
 
 **app_version**: The version of the app that was used for sending this event.
 
@@ -39,7 +39,7 @@ When viewed in the web viewer, this value is displayed in a readable date-time f
 
 **studyGroup_name**: The group name this event is associated with. Is left empty, if no group was associated with this event.
 
-**eventType**: The name of the according event (See [Events](Setting-up-studies.md#events) for more information on events).
+**eventType**: The name of the according event (See [Events](Setting-up-studies#events) for more information on events).
 
 **timezone**: The timezone the device, that sent this event, was sent to.
 
@@ -56,7 +56,7 @@ On top of the variable columns and [Base Columns](#base-columns) a questionnaire
 
 **formDuration**: Represents the number of milliseconds the participant needed to complete the questionnaire.
 
-**lastInvitation**: The [unix timestamp](https://en.wikipedia.org/wiki/Timestamp) (in milliseconds) for the time of the last issued [invitation to the questionnaire](setting-up-studies.md#events).
+**lastInvitation**: The [unix timestamp](https://en.wikipedia.org/wiki/Timestamp) (in milliseconds) for the time of the last issued [invitation to the questionnaire](setting-up-studies#events).
 When viewed in the web viewer, this value is displayed in a readable date-time format (you can view the timestamp by moving the mouse cursor over the value).
 
 **lastInvitation_formatted**: The same value as "lastInvitation" but formatted in a readable date-time format. When viewed in the web viewer, this column is hidden.
@@ -70,9 +70,9 @@ This file is meant to give a quick overview over (recent) activities in your stu
 
 On top of the [Base Columns](#base-columns), the events.csv also has the following columns:
 
-**new_schedule**: Only set when the event type is ["schedule_changed"](setting-up-studies.md#events). The new schedule that was set by the participant.
+**new_schedule**: Only set when the event type is ["schedule_changed"](setting-up-studies#events). The new schedule that was set by the participant.
 
-**actionScheduledTo**: A [unix timestamp](https://en.wikipedia.org/wiki/Timestamp) (in milliseconds) representing the time when a scheduled action was supposed to be fired. Is only set when the event type is ["invitation", "notification", "reminder", "invitation_missed", "message" or "actions_executed"](setting-up-studies.md#events).
+**actionScheduledTo**: A [unix timestamp](https://en.wikipedia.org/wiki/Timestamp) (in milliseconds) representing the time when a scheduled action was supposed to be fired. Is only set when the event type is ["invitation", "notification", "reminder", "invitation_missed", "message" or "actions_executed"](setting-up-studies#events).
 When viewed in the web viewer, this value is displayed in a readable date-time format (you can view the timestamp by moving the mouse cursor over the value).
 
 **actionScheduledTo_formatted**: The same value as "actionScheduledTo" but formatted in a readable date-time format. When viewed in the web viewer, this column is hidden.
@@ -94,7 +94,7 @@ When viewed in the web viewer, this value is displayed in a readable date-time f
 
 **responseTime_formatted**: The same value as "responseTime" but formatted in a readable date-time format. When viewed in the web viewer, this column is hidden.
 
-**page**: The page that was accessed (See [Urls to web version](Setting-up-studies.md#urls-to-web-version) for more information). Possible values are:
+**page**: The page that was accessed (See [Urls to web version](Setting-up-studies#urls-to-web-version) for more information). Possible values are:
 
 `app_install` (the direct link to the app install instructions), `study` (the direct link to the study information), `questionnaire X` (the direct link to a specific questionnaire), `navigatedFromHome` (when the participant has navigated to the study from the starting page), `navigatedFromHome_noJs` (the same as "navigatedFromHome" but when the user has JavaScript disabled).
 
@@ -111,7 +111,7 @@ Here, you will find a collection of charts to give you a quick overview over the
 
 
 ### Participant
-This gives you detailed information about specific participants. If you have set [individual charts](Setting-up-studies.md#create-charts) for the study, they are calculated as well.
+This gives you detailed information about specific participants. If you have set [individual charts](Setting-up-studies#create-charts) for the study, they are calculated as well.
 
 ### Web access
 Here, you will find a collection of charts detailing monthly and daily page views.
