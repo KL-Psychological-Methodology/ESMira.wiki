@@ -1,23 +1,28 @@
+## ESMira for participants
+
+To read about publicly available features of an ESMira server (for example the Web interface for completing questionnaires in the browser) read [Public features](Public-features.md).
+
 ## Getting started:
 
 ESMira is designed to be set up with very little knowledge and low requirements.
-The smartphone app itself is not bound to any webserver. This means that you can use an existing app from the AppStore:
+The smartphone app itself is not bound to any webserver. This means that you can use the existing app from the AppStore for your server:
 * [ESMira in Google Play](https://play.google.com/store/apps/details?id=at.jodlidev.esmira)
 * [ESMira in the Apple Store](https://apps.apple.com/gb/app/esmira/id1538774594)
 
-To set up you own server (where data of your participants will be transferred to), follow this [step by step tutorial](Setting-up-a-server).
+To set up your own server (where data of your participants will be transferred to), follow this [Step By Step Tutorial](Setting-up-a-server).
+
+Next, you should read more about the admin panel.
+
+## Admin panel
+
+To get accustomed to the admin panel and read about its capabilities read [The admin panel](The-admin-panel.md).
 
 
-Next, you should get accustomed with the web interface and read
-[Web-Overview](Web-overview).
+## App overview
 
-For an overview about the ESMira smartphone app go to [App Overview](App-overview).
+To get more information about the ESMira apps (Android and iOS) read [App-overview](App-overview.md)
 
 
-## Creating a study:
+## How to help
 
-You can create new studies by logging to the web interface of your server using a common web browser (with JavaScript enabled). See more at
-[Study administration](Study-administration).
-
-When you are ready to review the data of your study, have a look at
-[Downloaded data](Downloaded-data)
+Do you want to help to translate ESMira? Are you missing a feature or want to help to develop ESMira? Read more in [Help development](Help-development.md)
