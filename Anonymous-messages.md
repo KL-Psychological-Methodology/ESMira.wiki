@@ -1,6 +1,8 @@
+[[/images/web_messages-en.png]]
+
 Participants can anonymously send messages to the server and researchers can message their participants (either one at a time or to all participants at once).
 
-> **Note**: Be aware that messages only work through the app. Participants on the web version can not receive or send study messages
+> **Note**: Be aware that messages only work through the app. Participants that use the web version can not receive or send study messages
 
 ### Sending messages
 

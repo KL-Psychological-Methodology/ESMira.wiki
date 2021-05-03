@@ -1,23 +1,26 @@
 [[/images/web_home-en.png]]
 
+This is the starting page of the ESMira server.
+
 
 ## Participate in a study
-This option leads to a list of all publicly available studies on the server. Hidden studies can be displayed by an access key.
+This option leads to a list of all publicly available studies on the server. Hidden studies can be displayed by entering an access key.
 
-Depending on if [Web](Setting-up-studies#availability-and-runtime) is enabled for the study, the study link will either lead to the study overview (then leading to its questionnaires), or to the app install instructions:
+If [web](Setting-up-studies#availability-and-runtime) is enabled, a study link will either lead to the study overview (then leading to its questionnaires), or to the app install instructions:
 
 
 ### Study overview
-In the study overview the [study description](Setting-up-studies#study-description) (if existing) is displayed and below all questionnaires that are accessible in the Web version are listed. After selecting a questionnaire, the participant is asked to accept the [informed consent](Setting-up-studies#study-description) (if existing) and then needs to choose a user id.
-If the participant uses the same device and has cookies enabled, accepting the informed consent and entering the user id only has to be done once per study.
+This overview will show the [study description](Setting-up-studies#study-description) (if existing) at the top and listed below are all questionnaires that are accessible in the web version. After selecting a questionnaire, the participant is asked to accept the [informed consent](Setting-up-studies#study-description) (if existing) and then needs to choose a user id.
+
+> **Note**: The participant only has to accept the informed consent and enter the user id once. But only if the same device (with cookies enabled) is used.
 
 > **Note**: You can also directly link to the study overview. See [Urls to web version](Setting-up-studies#study-information).
 
 
 #### Questionnaires
 
-Questionnaires in the web version are set up the same as in the smartphone apps.
-But because of technical restrictions, the visual analogue scale behaves slightly different when the participant has JavaScript disabled (which is marked as "Web-NOJS" in the [app_type](Show-data-or-statistics#base-columns)):
+Questionnaires in the web version are set up the same way as in the smartphone apps.
+But because of technical restrictions, the visual analogue scale behaves slightly different when the participant has JavaScript disabled (in the data file this is marked as "Web-NOJS" in the [app_type](Show-data-or-statistics#base-columns)):
 The thumb will initially be positioned at position 50. Also, without Javascript it can not be detected when the item was skipped, and it will have the value 50 instead.
 
 > **Note**: You can also directly link to a questionnaire. See [Urls to web version](Setting-up-studies#direct-link-to-a-specific-questionnaire).
@@ -31,9 +34,9 @@ The app install instructions consist of the [additional app installations instru
 
 ## Show statistics from studies
 
-This option leads to a list of all publicly available studies on the server that have [public graphs](Setting-up-studies#create-charts). Hidden studies can be displayed by an access key.
+This option leads to a list of all publicly available studies on the server which have [public graphs](Setting-up-studies#create-charts) set up. Hidden studies can be displayed by entering an access key.
 
-All graphs where [Only visible for participants who have finished the study](Setting-up-studies#configuring-a-chart) is **not** set to true will be displayed.
+Graphs which have the option [Only visible for participants who have finished the study](Setting-up-studies#configuring-a-chart) set to true will not be displayed.
 
 
 

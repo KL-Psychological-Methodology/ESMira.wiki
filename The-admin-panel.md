@@ -1,6 +1,6 @@
 [[/images/web_admin-en.png]]
 
-Some options are only available if the account has the according permissions (see [User accounts](User-accounts) for more information).
+> **Note**: Some options are only available if the account has the according permissions (see [User accounts](User-accounts) for more information).
 
 
 ## Edit studies
@@ -8,12 +8,12 @@ Create new studies or edit existing ones. Learn more in [Setting up studies](Set
 
 
 ## Messages
-Learn more in [Anonymous messages](Anonymous-messages).
+Send messages to participants and read messages that have been sent to you. Learn more in [Anonymous messages](Anonymous-messages).
 When there are unread messages, its icon will be red instead of blue.
 
 
 ## Show data / statistics
-Use this option to download your study data, check the current data of your study in the web viewer or view several statistics about the study or your users.
+Use this option to download your study data, check the current data of your study in the web viewer or view several statistics about your studies or your users.
 
 Learn more in [Show data or statistics](Show-data-or-statistics).
 
@@ -37,8 +37,8 @@ When the ESMira server encountered an internal error, it will produce an error r
 
 
 ## Change password
-Change the password of your account
+Change the password of your account.
 
 
-## Logout XXX
+## Logout [Username]
 Log out from the admin interface.

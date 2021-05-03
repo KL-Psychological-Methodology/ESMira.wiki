@@ -4,7 +4,7 @@ Apart from the "admin privilege", all permissions are designated for specific st
 An account that is defined as "admin", has full control over all settings, studies and accounts and also has access to all study data.
 
 ### Publish study
-This is an extension of the "change study" permission. A user without "publish permission" is not able to publish or unpublish a study and also can not change (or add) access keys for a study.
+This is an extension of the "alter study" permission. A user without "publish permission" is not able to publish or unpublish a study and also can not change (or add) access keys for a study.
 
 ### Alter study
 With this permission, a user can make changes to a study.
