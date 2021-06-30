@@ -35,7 +35,7 @@ Change various descriptive settings of the study. These include:
 
 **Instructions after joining (can be left empty)**: In the app, these instructions will be shown right after joining the study (if not empty). They will not be shown in the web version.
 
-**Additional app installations instructions (Web version)**: A (HTML)-Text which is shown in the [App Install instructions](Public-features#app-install-instructions).
+**Additional app installations instructions (Web version)**: A (HTML)-Text which is shown in the [App Install instructions](ESMira-Website#app-install-instructions).
 
 **Instructions for choosing a username**: In the web version, participants can choose their own username (in the app, a random username is generated automatically). These instructions are shown in the web version when creating a username.
 
@@ -77,7 +77,7 @@ Most items can be set to forced choice (by ticking "Must be filled out") and can
 **Visual analogue scale**: A scale representing 0 to 100 from left to right.
 If no default value is used, the scale will initially be empty and when selected, a thumb will appear at the clicked position.
 
-> **Note**: Be aware that the visual analogue scale behaves slightly different in the web version when the participant has JavaScript disabled (see [Public features](Public-features#questionnaires))
+> **Note**: Be aware that the visual analogue scale behaves slightly different in the fallback version (see [ESMira Website](ESMira-Website#differences-in-the-fallback-version))
 
 **List - single choice**: A list where the user can choose **one item** out of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems. The item that was chosen will be saved as text in the data file.
 
@@ -189,9 +189,9 @@ The following events are possible:
 Charts are useful for giving your participants feedback and are also a way for you to have live statistics in the web interface (See [Show data or statistics](Show-data-or-statistics)).
 Charts can either be calculated **using all participants' data** or individually by only **using data from one participant**.
 
-Charts that use all participants' data are publicly visible (in the app and also in the Web Interface. See [Show statistics from studies](Public-features#show-statistics-from-studies)). Data for these charts are collected on the server.
+Charts that use all participants' data are publicly visible (in the app and also in the Web Interface. See [Show statistics from studies](ESMira-Website#show-statistics-from-studies)). Data for these charts are collected on the server.
 
-Individual charts are only available for participants using the Android or iOS app and are visible for them only (the researcher can also calculate individual charts in the [Data section](Show-data-or-statistics#participant)). Only data from the individual participant is used for these charts.
+Individual charts are only available for participants using the Android or iOS app and are visible for them only (the researcher can also calculate individual charts in the [Data section](Data-and-statistics#participant)). Only data from the individual participant is used for these charts.
 
 
 ### Configuring a chart

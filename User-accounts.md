@@ -13,4 +13,4 @@ With this permission, a user can make changes to a study.
 This permission is needed to be able to read (write) study messages from (or to) participants.
 
 ### Read data
-This permission is needed to view study data (See [Show data / statistics](Show-data-or-statistics)).
+This permission is needed to view study data (See [Data and statistics](Data-and-statistics)).
