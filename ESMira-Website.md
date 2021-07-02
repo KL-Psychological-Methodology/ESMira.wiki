@@ -99,3 +99,6 @@ Graphs which have the option [Only visible for participants who have finished th
 ## Show server statistics
 
 The server tracks basic information over all studies on this server and displays them on this page.
+
+# Admin interface for researchers
+Have a look at [The admin interface](The-admin-interface)

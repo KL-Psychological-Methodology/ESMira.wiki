@@ -15,11 +15,11 @@ The smartphone app itself is not bound to any webserver. This means that you can
 
 To set up your own server (where data of your participants will be transferred to), follow this [Step By Step Tutorial](Setting-up-a-server).
 
-Next, you should read [Conditions for using ESMira](Conditions-for-using-ESMira) and [The admin panel](The-admin-panel).
+Next, you should read [Conditions for using ESMira](Conditions-for-using-ESMira) and [The admin interface](The-admin-interface).
 
 ## Admin panel
 
-To get accustomed to the admin panel and read about its capabilities read [The admin panel](The-admin-panel).
+To get accustomed to the admin panel and read about its capabilities read [The admin interface](The-admin-interface).
 
 
 

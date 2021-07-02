@@ -6,8 +6,8 @@ If you want to translate ESMira into a new language, you are very welcome to. Pl
 # Developing ESMira
 
 The ESMira project is split into two different parts:
-
 Its smartphone apps (Android and iOS) and the server.
+
 
 ## Smartphone apps
 
@@ -71,10 +71,12 @@ The server consists of:
   
 ESMira does not use an external database. All data is saved into a folder called _data_ and can be found in the _dist_ folder.
 
+
 ### Prerequisites
 
 * NodeJs, which comes with npm and is used to build the project.
 * A webserver with PHP for testing ([XAMPP](https://www.apachefriends.org/de/index.html) for example).
+
 
 ### Getting started
 
@@ -98,7 +100,7 @@ The ESMira-web folder has the following sub-folders:
 
 * **build**: All configurations for the build process are in there.
 * **dist**: This is where the web application will be built to. Do not make changes in here as they will be automatically overwritten.
-* **src**: The actual source files. The files in here will be built by running `npm run dev`. Changes have to be done in here.
+* **src**: The actual source files. The files in here will be built by running `npm run dev`. Changes have to be done in this folder.
 
 
 

@@ -32,4 +32,4 @@ Follow the instructions and provide a server name, username and password. Make s
 
 Your own ESMira server should now be set up successfully!
 
-Next, you should read [Conditions for using ESMira](Conditions-for-using-ESMira) and [The admin panel](The-admin-panel).
+Next, you should read [Conditions for using ESMira](Conditions-for-using-ESMira) and [The admin interface](The-admin-interface).
