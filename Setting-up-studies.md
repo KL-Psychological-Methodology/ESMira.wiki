@@ -261,7 +261,6 @@ You can create a QR code that can be quickly scanned by participants to join the
 For the ESMira app, it does not matter which QR code is scanned. They all lead to the study. But you can control where the QR code leads when it is scanned by third party QR scanner apps.
 
 ### Urls to web version
-
 These urls that are also incorporated into the QR code.
 If you want to give participants the option to use the web version of ESMira, you can give them direct links to either the overview of the study or directly to a specific questionnaire.
 Three different types of urls are generated:
