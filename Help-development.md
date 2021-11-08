@@ -1,5 +1,5 @@
 # Translations
-At the moment, ESMira is translated into english and german. If you want to help us fine tune our translations you can do that at [https://translations.jodlidev.at/projects/](https://translations.jodlidev.at/projects/).
+At the moment, ESMira is translated into english and german. If you want to help us fine tune our translations you can do that at [https://translate.jodli.dev/projects/esmira/](https://translate.jodli.dev/projects/esmira/).
 If you want to translate ESMira into a new language, you are very welcome to. Please email us at [esmira@kl.ac.at](esmira@kl.ac.at) and we will unlock your language right away!
 
 
