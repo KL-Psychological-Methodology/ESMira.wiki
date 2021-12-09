@@ -10,7 +10,7 @@ Its minimal requirements are:
 > **Note**: These instructions assume that you want to install ESMira in the root folder of your domain (e.g. `https://example.com/`). ESMira can also be installed in a sub folder (e.g. `https://example.com/thisIsAFolder/subSubFolder`) without any additional steps required. Just copy the files to the desired location.
 
 ### Step 1: Download ESMira
-Download the zipped release of ESMira: [Direct link](https://github.com/KL-Psychological-Methodology/ESMira-web/releases/download/latest/ESMira-web.zip)
+Download the zipped release of ESMira: [Direct link](https://github.com/KL-Psychological-Methodology/ESMira-web/releases/latest/download/ESMira-web.zip)
 
 ### Step 2: Unzip and transfer to your server
 
