@@ -266,16 +266,37 @@ If you want to give participants the option to use the web version of ESMira, yo
 Three different types of urls are generated:
 
 #### Study information
+> **Examples:**\
+> www.example.com/1234 \
+> www.example.com/accessKey \
+> www.example.com/1234-accessKey
+
 A page that shows the [study information](#study-description) and a list of all available questionnaires.
-This url has the format `https://example.com/[ACCESS KEY]+[STUDY ID]` or, if the study has no access key: `https://example.com/[STUDY ID]`.
+This url has three possible formats:
+* `https://example.com/[STUDY ID]`: When the study does not use any access key.
+* `https://example.com/[ACCESS KEY]` or `https://example.com/[STUDY ID]-[ACCESS KEY]`: The only difference between the two is that the latter will always lead to the specific study. The first will as well except when another study with the same access key exists. Then it will lead to a list of all studies with that access key.
 
 #### App installation instructions
+> **Examples:**\
+> www.example.com/app-1234 \
+> www.example.com/app-accessKey \
+> www.example.com/app-1234-accessKey
+
 A page with automatically generated instructions on how to install the ESMira app on Android or iOS. The [additional app installation instructions](#study-description) are shown at the beginning of the page.
-This url has the format `https://example.com/[ACCESS KEY]+a[STUDY ID]` or, if the study has no access key: `https://example.com/a[STUDY ID]`.
+This url has three possible formats:
+* `https://example.com/app-[STUDY ID]`: When the study does not use any access key.
+* `https://example.com/app-[ACCESS KEY]` or \
+ `https://example.com/app-[STUDY ID]-[ACCESS KEY]`: The only difference between the two is that the latter will always lead to the specific study. The first will as well except when another study with the same access key exists. Then it will lead to a list of all studies with that access key.
 
 #### Direct link to a specific questionnaire
+> **Examples:**\
+> www.example.com/survey-12345 \
+> www.example.com/survey-12345-accessKey
+
 A direct link to a specific questionnaire of the study. If the participant opens the questionnaire for the first time, the participant is asked to accept the informed consent (if one is given in [study information](#study-description)) and provide a user id.
-This url has the format `https://example.com/[ACCESS KEY]+a[STUDY ID].[QUESTIONNAIRE INDEX NUMBER]` or, if the study has no access key: `https://example.com/a[STUDY ID].[QUESTIONNAIRE INDEX NUMBER]`.
+This url has two possible formats:
+* `https://example.com/survey-[STUDY ID]`: When the study does not use any access key.
+* `https://example.com/survey-[STUDY ID]-[ACCESS KEY]`: When the study needs an access key.
 
 > **Note**: If the web version is disabled in [Availability and runtime](#availability-and-runtime), all links will automatically lead to the "App installation instructions".
 
