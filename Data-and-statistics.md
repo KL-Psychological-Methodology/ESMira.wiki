@@ -40,7 +40,7 @@ When viewed in the web viewer, this value is displayed in a readable date-time f
 
 **studyGroup_name**: The group name this event is associated with. If no group was associated with this event, this is left empty.
 
-**eventType**: The name of the according event (See [Events](Setting-up-studies#events) for more information on events).
+**eventType**: The name of the according event (See [Events](Edit-triggers#events) for more information on events).
 
 **timezone**: The timezone of the device, that was used by the participant.
 
@@ -95,7 +95,7 @@ When viewed in the web viewer, this value is displayed in a readable date-time f
 
 **responseTime_formatted**: The same value as "responseTime" but formatted in a readable date-time format. When viewed in the web viewer, this column is hidden.
 
-**page**: The page that was accessed (See [Urls to web version](Setting-up-studies#urls-to-web-version) for more information). Possible values are:
+**page**: The page that was accessed (See [Urls to web version](Publication-Links--QR-code#urls-to-web-version) for more information). Possible values are:
 `app_install` (the direct link to the app install instructions), `study` (the direct link to the study information), `questionnaire [Questionnaire Index]` (the direct link to a specific questionnaire), `navigatedFromHome` (when the participant has navigated to the study from the starting page), `navigatedFromHome_noJs` (the same as "navigatedFromHome" but when the user has JavaScript disabled).
 
 **referer**: The [HTTP Referrer String](https://en.wikipedia.org/wiki/HTTP_referer) that is sent by the browser when accessing the web page.
@@ -111,7 +111,7 @@ In the summary you will find a collection of charts to give you a quick overview
 
 
 ### Participant
-This gives you detailed information about specific participants. If you have created [individual charts](Setting-up-studies#create-charts) for the study, they are calculated as well.
+This gives you detailed information about specific participants. If you have created [individual charts](Create-charts) for the study, they are calculated as well.
 
 ### Web access
 Here, you will find a collection of charts detailing monthly and daily page views.

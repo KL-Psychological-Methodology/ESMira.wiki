@@ -61,15 +61,15 @@ This is the starting page of the ESMira server.
 ## Participate in a study
 This option leads to a list of all publicly available studies on the server. Hidden studies can be displayed by entering an access key.
 
-If [web](Setting-up-studies#availability-and-runtime) is enabled, a study link will either lead to the study overview (then leading to its questionnaires), or to the app install instructions:
+If [web](Availability-and-runtime) is enabled, a study link will either lead to the study overview (then leading to its questionnaires), or to the app install instructions:
 
 
 ### Study overview
-This overview will show the [study description](Setting-up-studies#study-description) (if existing) at the top and listed below are all questionnaires that are accessible in the web version. After selecting a questionnaire, the participant is asked to accept the [informed consent](Setting-up-studies#study-description) (if existing) and then needs to choose a user id.
+This overview will show the [study description](Study-description) (if existing) at the top and listed below are all questionnaires that are accessible in the web version. After selecting a questionnaire, the participant is asked to accept the [informed consent](Study-description) (if existing) and then needs to choose a user id.
 
 > **Note**: The participant only has to accept the informed consent and enter the user id once. But only if the same device (with cookies enabled) is used.
 
-> **Note**: You can also directly link to the study overview. See [Urls to web version](Setting-up-studies#study-information).
+> **Note**: You can also directly link to the study overview. See [Urls to web version](Study-description).
 
 
 #### Questionnaires
@@ -77,20 +77,20 @@ This overview will show the [study description](Setting-up-studies#study-descrip
 Questionnaires in the web version are set up the same way as in the smartphone apps.
 
 
-> **Note**: You can also directly link to a questionnaire. See [Urls to web version](Setting-up-studies#direct-link-to-a-specific-questionnaire).
+> **Note**: You can also directly link to a questionnaire. See [Urls to web version](Publication-Links--QR-code#direct-link-to-a-specific-questionnaire).
 
 ### App install instructions
-The app install instructions consist of the [additional app installations instructions](Setting-up-studies#study-description), the [study description](Setting-up-studies#study-description) and a generated step-by-step guide on how to download the app and join the study.
+The app install instructions consist of the [additional app installations instructions](Study-description), the [study description](Study-description) and a generated step-by-step guide on how to download the app and join the study.
 
-> **Note**: You can also directly link to the app install instructions. See [Urls to web version](Setting-up-studies#app-installation-instructions).
+> **Note**: You can also directly link to the app install instructions. See [Urls to web version](Publication-Links--QR-code#app-installation-instructions).
 
 
 
 ## Show statistics from studies
 
-This option leads to a list of all publicly available studies on the server which have [public graphs](Setting-up-studies#create-charts) set up. Hidden studies can be displayed by entering an access key.
+This option leads to a list of all publicly available studies on the server which have [public graphs](Create-charts) set up. Hidden studies can be displayed by entering an access key.
 
-Graphs which have the option [Only visible for participants who have finished the study](Setting-up-studies#configuring-a-chart) set to true will not be displayed.
+Graphs which have the option [Only visible for participants who have finished the study](Create-charts#configuring-a-chart) set to true will not be displayed.
 
 
 

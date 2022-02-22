@@ -44,7 +44,7 @@ The following instructions are only necessary if you get warned on the initializ
 Most features of ESMira will work without URL rewrite except for two things:
 * Making sure that the data folder is not accessible from the internet
 > **Important**: Without .htaccess support (or alternatives) you need to make sure that the "esmira_data" directory is at a location that can **not** be accessed from the internet or all your study data will be easily accessible to everybody!
-* Short study urls as listed in [Urls to web version](Setting-up-studies#urls-to-web-version)
+* Short study urls as listed in [Urls to web version](Publication-Links--QR-code#urls-to-web-version)
 
 Enabling URL rewrite is different on different server architectures. Please follow the instructions according to your server:
 
@@ -63,7 +63,7 @@ systemctl apache2 restart
 ```
 
 #### Enable mod_rewrite
-(needed to make [short links to studies](Setting-up-studies#urls-to-web-version) work)
+(needed to make [short links to studies](Publication-Links--QR-code#urls-to-web-version) work)
 
 Run the following command in your console (you need to run this command with root privileges):
 ```
