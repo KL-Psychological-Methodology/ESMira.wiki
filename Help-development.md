@@ -1,6 +1,6 @@
 # Translations
-At the moment, ESMira is translated into english and german. If you want to help us fine tune our translations you can do that at [https://translate.jodli.dev/projects/esmira/](https://translate.jodli.dev/projects/esmira/).
-If you want to translate ESMira into a new language, you are very welcome to. Please email us at [esmira@kl.ac.at](esmira@kl.ac.at) and we will unlock your language right away!
+If you want to help us fine tune our translations you can do that at [https://translate.jodli.dev/projects/esmira/](https://translate.jodli.dev/projects/esmira/).
+If you want to translate ESMira into a new language, you are very welcome to. Please contact us via the [discussion forum](https://github.com/KL-Psychological-Methodology/ESMira/discussions), and we will unlock your language right away!
 
 
 # Developing ESMira
@@ -11,18 +11,18 @@ Its smartphone apps (Android and iOS) and the server.
 
 ## Smartphone apps
 
-The Smartphone apps can be divided into three parts:
+The smartphone apps can be divided into three parts:
 * The native Android app, written in Kotlin, which mainly comprises the UI.
 * The native iOS app, written in SwiftUI, which mainly comprises the UI.
-* A sharedCode library created with Kotlin Multiplatform Mobile (<https://kotlinlang.org/lp/mobile/>) that are included in both the Android and iOS app and contains the main codebase.
+* A sharedCode library created with Kotlin Multiplatform Mobile (<https://kotlinlang.org/lp/mobile/>) that is included in both the Android and iOS app and contains the main codebase.
 
 ### Prerequisites
 
 * _Android Studio_, for developing the Android app and compiling the sharedCode library for Android and iOS.
 * _Kotlin Multiplatform Mobile Plugin_ for Android Studio (only for the iOS app).
-* _Xcode_, for developing the iOS app.
+* _Xcode_ for developing the iOS app.
 
-> **Note**: Because Apple is greedy, they made sure that it is extremely difficult to develop iOS apps on any other operating system than a Mac. If you use Windows or Linux, you will only be able to test the Android app and sharedCode but not the iOS app.
+> **Note**: Apple made sure that it is extremely difficult to develop iOS apps on any other operating system than a Mac. If you use Windows or Linux, you will only be able to test the Android app and sharedCode but not the iOS app.
 
 
 ### Getting started
@@ -32,7 +32,7 @@ The Smartphone apps can be divided into three parts:
   
 2. **(Only needed for iOS)** Start Android Studio. In the welcome screen select _Configure_>_Plugins_. Then select the _Marketplace_ tab, type "Kotlin Multiplatform Mobile" into the search field and install the plugin.
 
-3. **(Only needed for iOS)** Install Xcode from the App store of your mac.
+3. **(Only needed for iOS)** Install Xcode from the App store of your Mac.
    
 4. Clone the project from <https://github.com/KL-Psychological-Methodology/ESMira-apps>
    
@@ -42,7 +42,7 @@ The Smartphone apps can be divided into three parts:
 
 ### Structure
 
-In the ESMira-apps folder there are three subfolders:
+In the ESMira-apps folder there are three sub folders:
 
 * **androidApp**: This is the Android app. Open this folder with Android Studio. It mainly includes code for the UI.
 * **iosApp**: This the iOS app. Open this folder with Xcode. It mainly includes code for the UI.
@@ -60,8 +60,6 @@ The _sharedCode_ has three sub-modules:
 
 > **Note**: Android Studio has problems showing all modules of multiplatform projects correctly. The folder "androidMain" is not listed for the module "sharedCode" in the "Android" view of the left pane. Use the "Project" view instead.
 
-> **Note**: In iOS the sharedCode library is cached by xCode. In order to make sure that xCode actually bundles the new version of the library into the app, you need to rebuild the project first.
-
 
 ## The server
 
@@ -75,7 +73,7 @@ ESMira does not use an external database. All data is saved into a folder called
 ### Prerequisites
 
 * NodeJs, which comes with npm and is used to build the project.
-* A webserver with PHP for testing ([XAMPP](https://www.apachefriends.org/de/index.html) for example).
+* A webserver with PHP for testing (e.g. [XAMPP](https://www.apachefriends.org/de/index.html) on Windows).
 
 
 ### Getting started
@@ -98,7 +96,7 @@ ESMira does not use an external database. All data is saved into a folder called
 
 The ESMira-web folder has the following sub-folders:
 
-* **build**: All configurations for the build process are in there.
+* **build_configs**: All configurations for the build process are in there.
 * **dist**: This is where the web application will be built to. Do not make changes in here as they will be automatically overwritten.
 * **src**: The actual source files. The files in here will be built by running `npm run dev`. Changes have to be done in this folder.
 
@@ -107,8 +105,8 @@ The ESMira-web folder has the following sub-folders:
 # Good to know
 
 ## Developer mode
-You can enable the developer mode in the ESMira app to get access to some additional features. To enable it, tap the "settings" icon 10 times until a dialog shows up that asks for a password. There, you enter "Jaynestown" and press OK.
+You can enable the developer mode in the ESMira app to get access to some additional features. To enable it, tap the gear icon at the top right of the starting screen. Then select "About ESMira". In the following screen tap the ESMira icon 10 times until a dialog shows up that asks for a password. There, you enter "Jaynestown" and press OK.
 
-To disable developer mode, press the "settings" icon 10 times again.
+To disable developer mode, press the ESMira icon 10 times again.
 
 This will change the transmitted [app_type](Data-and-statistics#base-columns) to XXX_dev (or, if disabled again, XXX_wasDev).

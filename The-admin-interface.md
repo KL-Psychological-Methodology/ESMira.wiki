@@ -1,4 +1,6 @@
-[[/images/web_admin-en.png]]
+<p align="center">
+	<img src="https://raw.githubusercontent.com/KL-Psychological-Methodology/ESMira/main/about/screenshots/admin_home.png" alt="ESMira" height="300"/>
+</p>
 
 > **Note**: Some options are only available if the account has the according permissions (see [User accounts](User-accounts) for more information).
 
@@ -8,7 +10,7 @@ Create new studies or edit existing ones. Learn more in [Setting up studies](Set
 
 
 ## Messages
-Send messages to participants and read messages that have been sent to you. Learn more in [Anonymous messages](Anonymous-messages).
+Send messages to participants and read messages that have been sent to you. Learn more in [Anonymous chat messages](Anonymous-chat-messages).
 When there are unread messages, its icon will be red instead of blue.
 
 
@@ -36,8 +38,8 @@ Allows you to change general settings of the server.
 When the ESMira server encountered an internal error, it will produce an error report. If there are new error reports, its icon will be red instead of blue. 
 
 
-## Change password
-Change the password of your account.
+## Edit user account
+Change the username or password of your account. You can also view your login history and view (and delete) your login token for each device that has logged in.
 
 
 ## Logout [Username]

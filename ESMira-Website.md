@@ -1,6 +1,6 @@
 ## Compatibility
 
-The web frontend of ESMira relies heavily on JavaScript (Features used from ECMAScript 2015: Promise, Promise.all, classList, function.bind and const) and css (display: flex).
+The web frontend of ESMira relies heavily on JavaScript (Features used from ECMAScript 2015: Promise, Promise.all, classList, function.bind() and const) and css (display: flex).
 
 If a browser is too old to support these features or has JavaScript disabled, it is automatically redirected to a reduced fallback version. 
 
@@ -23,7 +23,7 @@ There are a couple of direct urls that hardcoded into the web interface.
 
 ### [URL]/?lang=[LANGCODE]
 
-Switches the language of the website.\
+Shows the websitde in this language (if available).\
 Example: <https://esmira.kl.ac.at/?lang=de>
 
 ### [URL]/?impressum
@@ -43,17 +43,16 @@ Example: <https://esmira.kl.ac.at/?about>
 
 ### [URL]/?studies
 
-Leads to the list of studies for participation.\
+Leads to the list of active studies.\
 Example: <https://esmira.kl.ac.at/?studies>
-
-### [URL]/server_statistics.php?image
-Dynamically creates a png image of the server statistics (can also be combined with lang).\
-Example: <https://esmira.kl.ac.at/server_statistics.php?image&lang=en>
 
 
 # Public features
 
-[[/images/web_home-en.png]]
+<p align="center">
+	<img src="https://raw.githubusercontent.com/KL-Psychological-Methodology/ESMira/main/about/screenshots/web_home.png" alt="ESMira" height="300"/>
+</p>
+
 
 This is the starting page of the ESMira server.
 
@@ -67,7 +66,7 @@ If [web](Availability-and-runtime) is enabled, a study link will either lead to 
 ### Study overview
 This overview will show the [study description](Study-description) (if existing) at the top and listed below are all questionnaires that are accessible in the web version. After selecting a questionnaire, the participant is asked to accept the [informed consent](Study-description) (if existing) and then needs to choose a user id.
 
-> **Note**: The participant only has to accept the informed consent and enter the user id once. But only if the same device (with cookies enabled) is used.
+> **Note**: If the same device (with cookies enabled) is used, accepting the informed consent and entering the user id will be remembered for each study.
 
 > **Note**: You can also directly link to the study overview. See [Urls to web version](Study-description).
 

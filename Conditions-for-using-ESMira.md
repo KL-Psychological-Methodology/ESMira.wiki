@@ -1,4 +1,9 @@
-ESMira is (and will be) completely open source and free for anyone to use (as long as its licence is respected of course).
+ESMira is (and will be) completely open source and free for anyone to use (as long as its GPL licence is respected of course).
 
-But if you decide to use ESMira in a publication, we kindly ask that you mention ESMira in your citations.
-A published paper that can be cited is in the works. Until then, please cite our website [https://esmira.kl.ac.at](https://esmira.kl.ac.at).
+But we kindly ask you to cite ESMira's publication in all your works where ESMira has been used:
+
+**APA:**\
+Lewetz, D., Stieger, S. (2023). ESMira: A decentralized open-source application for collecting experience sampling data. _Behavior Research Methods_
+
+**Bib:**\
+Coming soon

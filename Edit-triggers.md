@@ -3,7 +3,7 @@
 Trigger will either be executed by [events](#events) ("**Add event**") or on a [recurring basis](#schedules) ("**Add schedule**").
 When executed, all actions that have been created for the trigger will be carried out.
 
-> **Note**: Android and iOS behave slightly different when dealing with timed actions (either events with a timeout or schedules). See [Difference between Android and iOS](App-overview#timed-actions)
+> **Note**: Android and iOS behave slightly different when dealing with timed actions (either events with a timeout or schedules). See [Difference between Android and iOS](Smartphone-app-overview#timed-actions)
 
 
 ### Actions
@@ -14,7 +14,7 @@ These types of actions are possible:
 
 **Invitation to questionnaire using a notification**: Creates a clickable notification. When clicked, the notification will open the corresponding questionnaire.
 
-**Message to participant**: Sends a message to the participant using the [Message system](Anonymous-messages).
+**Message to participant**: Sends a message to the participant using the [Message system](Anonymous-chat-messages).
 
 **Simple notification**: Creates a simple notification that is not clickable.
 
@@ -30,7 +30,7 @@ When set to **random**, you have to provide a start and end time (which span the
 If you set a frequency greater than 1, you can also make sure, that the randomly chosen times can not be closer together than a minimal interval by changing "_Shortest interval_".
 Another option when set to **random** is to set "_Fixed_" to "On". This will "fix" the points in time for the rest of the study after they have been randomly chosen for the first time.
 
-> **Note**: On some (Android-) phones the background tasks responsible for time based notifications are restricted. Read [When notifications are not working](App-overview#when-notifications-are-not-working) for more information.
+> **Note**: On some (Android-) phones the background tasks responsible for time based notifications are restricted. Read [Notifications are not working for some participants](Best-practices-and-problems#Notifications-are-not-working-for-some-participants) for more information.
 
 
 ### Events
@@ -45,15 +45,15 @@ For each event you can provide a delay which defines that its actions should be 
 
 The following events are possible:
 
-**actions_executed**: Created, when the actions of a trigger are executed (Only created in iOS. See [Time of execution](App-overview#time-of-execution)).
+**actions_executed**: Created, when the actions of a trigger are executed (Only created in iOS. See [Time of execution](Smartphone-app-overview#time-of-execution)).
 
-**invitation**: Created, when a notification, that leads to a questionnaire, was created (only created in Android. See [Time of execution](App-overview#time-of-execution)).
+**invitation**: Created, when a notification, that leads to a questionnaire, was created (only created in Android. See [Time of execution](Smartphone-app-overview#time-of-execution)).
 
 **invitation_missed**: Created, when an invitation to a questionnaire was missed.
 
 **joined**: Created, when the study was joined.
 
-**message**: Created, when a message was sent as an action for a trigger (only created in Android. See [Time of execution](App-overview#time-of-execution)).
+**message**: Created, when a message was sent as an action for a trigger (only created in Android. See [Time of execution](Smartphone-app-overview#time-of-execution)).
 
 **quit**: Created, when the study was left.
 
@@ -61,12 +61,12 @@ The following events are possible:
 
 **rejoined**: Created, when the study was joined and there are still old statistics for this study saved in the app.
 
-**reminder**: Created, when a reminder for an invitation was issued (only created in Android. See [Time of execution](App-overview#time-of-execution)).
+**reminder**: Created, when a reminder for an invitation was issued (only created in Android. See [Time of execution](Smartphone-app-overview#time-of-execution)).
 
 **schedule_changed**: Created, when the participant changed the schedule of the study.
 
 **statistics_viewed**: Created, when the participant opened the statistics for a study.
 
-**study_message**: Created, when a study message (a message that can be sent to participants over the web interface. See [Sending message](Anonymous-messages#sending-messages)) was received.
+**study_message**: Created, when a study message (a message that can be sent to participants over the web interface. See [Sending message](Anonymous-chat-messages#sending-messages)) was received.
 
 **study_updated**: Created, when the study was updated.

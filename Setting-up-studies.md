@@ -1,5 +1,6 @@
-[[/images/web_adminStudy-en.png]]
-
+<p align="center">
+	<img src="https://raw.githubusercontent.com/KL-Psychological-Methodology/ESMira/main/about/screenshots/admin_study.png" alt="ESMira" height="300"/>
+</p>
 In this screen ou can view and change all settings for your study.
 
 ## Main features
@@ -10,17 +11,14 @@ In this screen ou can view and change all settings for your study.
 * [Edit triggers](Edit-triggers)
 * [Create charts](Create-charts)
 * [Calculate sum scores](Calculate-sum-scores)
-* [Study settings](Study-settings)
+* [Languages and random groups](Languages-and-random-groups)
 * [Publication, Links & QR code](Publication-Links--QR-code)
+* [Reward system](Reward-system)
+* [Study settings](Study-settings)
 
 ### Edit study source code
 
 Usually, you will not need this option. Here, you can view and manually change the source code (JSON) of the study.
-
-### Duplicate study & Delete study
-
-Use these buttons if you want to copy this study (to create a second study with the same settings) or delete the study.
-> **Note:** Be aware that when you delete a study, all its data (**and backups**) will be deleted and cannot be restored!
 
 ## Top buttons
 At the top right there are two buttons that appear when you make changes to the study:

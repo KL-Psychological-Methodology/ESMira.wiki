@@ -1,11 +1,11 @@
 ## Availability and runtime
 When setting the "_Study availability_" you limit on which platforms (Android, iOS or web interface) participants can join the study.
 
-If you only want to hide a specific questionnaire on a certain platform (but participants should still be able to join the study on that platform), you can scroll to the questionnaire and uncheck the platform in "_Availability of questionnaire_".
+If you only want to hide a specific questionnaire on a certain platform (but participants should still be able to join the study on that platform), you can select the questionnaire and uncheck the platform in "_Availability of questionnaire_".
 
 By setting an _end date_ or _runtime expiration_, you can control for how long a questionnaire is visible. With the _start date_ or _runtime activation_ you can hide a questionnaire at the beginning of a study and show it after a certain amount of time.
 
-Some other questionnaire specific settings:
+### Some other questionnaire specific settings:
 
 **Questionnaire can only be filled out once**: The questionnaire will be hidden for good as soon as it was filled out by the participant.
 
