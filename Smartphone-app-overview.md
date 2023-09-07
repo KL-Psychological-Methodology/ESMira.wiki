@@ -94,7 +94,7 @@ Additionally:
 
 
 ## When notifications are not working
-In most cases this is caused by specific phone models. Read [Notifications are not working for some participants](Best-practices-and-problems#Notifications-are-not-working-for-some-participants) for more information.
+In most cases this is caused by specific phone models. Read [Notifications are not working for some participants](Best-practices-and-common-problems#Notifications-are-not-working-for-some-participants) for more information.
 
 ## Permissions
 

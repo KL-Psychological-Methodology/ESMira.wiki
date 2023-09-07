@@ -4,7 +4,7 @@
 2. [App overview](Smartphone-app-overview)
 3. [Setting up a server](Setting-up-a-server)
 4. [Conditions for using ESMira](Conditions-for-using-ESMira)
-5. [Best practices](Best-practices-and-problems)
+5. [Best practices and common problems](Best-practices-and-common-problems)
 6. [The web interface](The-admin-interface)
     - [Setting up studies](Setting-up-studies)
       * [Study description](Study-description)

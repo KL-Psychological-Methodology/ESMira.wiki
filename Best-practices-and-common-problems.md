@@ -10,21 +10,27 @@ This is a collection of our own experiences and best practices that might be hel
 When using notifications, be aware that iOS has a hard limit of 64 notifications that can be pre-scheduled. For that reason, ESMira will try to never schedule more than 55 notifications at the same time (this includes each time of day in a schedule, each random notification when time of day are randomized and additional reminders that are set per notification). Read [Number of scheduled actions](Smartphone-app-overview#number-of-scheduled-actions) for more information.
 
 #### Always test your study design beforehand - on iOS and Android
-Please keep in mind that ESMira comes with no warranties and most of its features were developed with specific study designs in mind and might have not been tested in specific setups. When creating a new study, we recommend to run through the whole study as a participant yourself at least once to make sure everything works as expected. If possible, do that on Android and iOS since features might behave differently (or have bugs, we are not aware of).
+Please be aware that ESMira comes with no warranties and most of its features were developed with specific study designs in mind and might have not been tested in specific setups. When creating a new study, we recommend to run through the whole study as a participant yourself at least once to make sure everything works as expected. If possible, do that on Android and iOS since features might behave differently (or have bugs, we are not aware of).
 
 #### Ask others
-It might be helpful to head to the [discussion](https://github.com/KL-Psychological-Methodology/ESMira/discussions) forum and to ask how well a specific feature has been tested, what you should look out for or if there are any previous experiences that might help you. But please make sure to use the search function first to make sure others have not already asked the same questions :slightly_smiling_face:.
+It might be helpful to head to the [discussion forum](https://github.com/KL-Psychological-Methodology/ESMira/discussions) and ask how well a specific feature has been tested, what you should look out for, or if there are any previous experiences that might help you. But please make sure to use the search function in case others have already asked the same questions :slightly_smiling_face:.
 
 ### During the study
 
 #### Change schedules only when necessary
-Study settings can be changed after the study has started. In general that should not create problems in ESMira. But when your study is using schedules (e.g. for notifications), you need to be more careful: When changing the **number of** questionnaires, the **runtime** of questionnaires or anything in schedules itself, the mobile ESMira app will reset all schedules and reschedule them (and notify the user). This can lead to a situation where some notifications are [skipped on the day of the study update](#schedules-eg-notifications-are-sometimes-skipped-on-the-first-day).
+Study settings can be changed after the study has started. In general, that should not create problems in ESMira. But when your study is using schedules (e.g. for notifications), you need to be more careful: When changing the **number of** questionnaires, the **runtime** of questionnaires or anything in schedules itself, the mobile ESMira app will reset all schedules and reschedule them (and notify the user). This can lead to a situation where some notifications are [skipped on the day of the study update](#schedules-eg-notifications-are-sometimes-skipped-on-the-first-day).
+
+#### Be aware of the consequences of removing access keys
+If a study is not public but accessible through an access key, this key serves as a **password** for the study. Removing an existing key results in the following:
+- **Important:** Any participant that joined the study using that access key (or a qr code with that access key) will lose access to the study. They will not be able to upload any new data and will not be able to send messages.
+- Any QR code that was generated with that access key will not work anymore.
+- Any url to the study that uses that access key will not work anymore.
 
 #### Keep an eye on participation
 Keep an eye on incoming data (on a daily basis, if possible) especially on the first days of your study. When you see a sudden drop in filled out questionnaires, make sure that this is not caused by errors or misconfigurations. ESMira has a [Summary feature](Data-and-statistics#summary) and [Server statistics](https://github.com/KL-Psychological-Methodology/ESMira/wiki/The-admin-interface#show-server-statistics) that can help you keep track of your studies. Have a look at [Common problems](#Common-problems) for more information. 
 
 #### Participate in your own study
-To catch problems early, we recommend to participate in your own study on a regular basis. Participants often only seek help after several days when problems occur and when they do, it sometimes takes a while to realise that the problem is affecting others as well. By also participating yourself you can catch obvious problems while they are happening.
+To catch problems early, we recommend to participate in your own study on a regular basis. When problems occur, participants often only seek help after several days (or never) and when they do, it sometimes takes a while to realise that the problem is affecting more than one participant. By also participating yourself, you can catch obvious problems while they are happening.
 
 #### Keep an eye on messages
 In our own studies, [messages](Anonymous-chat-messages) are used frequently by participants. Apart from answering questions that might arise, often they are also a good precursor for misconfigurations or other problems. If you get similar questions on a regular basis then your study design might not be clear enough or maybe there are other problems that confuse your participants.
@@ -38,10 +44,11 @@ When joining a study (or when schedules are reset), some schedule will be skippe
 
 ### Notifications are not working for some participants
 This is a common problem that all Android app developers face. It is caused by manufacturers trying to boost the battery life of their device by sabotaging core Android features. Unfortunately the only solution for this problem is to ask participants for their exact model and version and then guide them through specific settings on their phone via messages and screenshots. ESMira is able to detect when notifications are not working properly and then shows a dialog that guides them through the process (using information provided on <https://dontkillmyapp.com>). But often, participants might need more help, since many settings provided by manufacturers are not very well done. When searching for solutions, a good place to start, is <https://dontkillmyapp.com>.
+
 The only upside is, that in recent years manufacturers have become much less aggressive with their "app killers" and the trend seems to be to (slowly) stop using those cheaty tactics altogether.
 
 ### The same data entries are stored multiple times
-The general approach is to rather save data multiple times then to not save it at all. Following this, the app will upload its data repeatedly until it is absolutely sure all entries were stored without any errors. This can lead to data being sent to the server multiple times, even though they are already stored properly. Common reasons for that are:
+The general approach is rather to save data multiple times then not to save them at all. Following this, the mobile app will upload its data repeatedly until it is absolutely sure all entries were stored without any errors. This can lead to data being sent to the server multiple times, even though they are already stored properly. Common reasons for that are:
 * There was a hiccup in the internet connection: ~~This can sometimes happen.~~ ESMira should be able to tell if an entry was already stored properly and prevent these kind of duplicates.
 * The server was able to save data properly but ran into another error. Please follow the steps in [Data are not saved](Data-are-not-saved)
 

@@ -30,7 +30,7 @@ When set to **random**, you have to provide a start and end time (which span the
 If you set a frequency greater than 1, you can also make sure, that the randomly chosen times can not be closer together than a minimal interval by changing "_Shortest interval_".
 Another option when set to **random** is to set "_Fixed_" to "On". This will "fix" the points in time for the rest of the study after they have been randomly chosen for the first time.
 
-> **Note**: On some (Android-) phones the background tasks responsible for time based notifications are restricted. Read [Notifications are not working for some participants](Best-practices-and-problems#Notifications-are-not-working-for-some-participants) for more information.
+> **Note**: On some (Android-) phones the background tasks responsible for time based notifications are restricted. Read [Notifications are not working for some participants](Best-practices-and-common-problems#Notifications-are-not-working-for-some-participants) for more information.
 
 
 ### Events
