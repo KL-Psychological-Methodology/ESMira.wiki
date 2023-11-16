@@ -6,7 +6,7 @@ But we kindly ask you to cite [ESMira's publication](https://doi.org/10.3758/s13
 Lewetz, D., Stieger, S. (2023). ESMira: A decentralized open-source application for collecting experience sampling data. _Behavior Research Methods_. https://doi.org/10.3758/s13428-023-02194-2
 
 ### AMA:
-Lewetz D, Stieger S. ESMira: A decentralized open-source application for collecting experience sampling data. _Behav Res_. Published online August 21, 2023. doi: [10.3758/s13428-023-02194-2](https://doi.org/10.3758/s13428-023-02194-2)
+Lewetz D, Stieger S. ESMira: A decentralized open-source application for collecting experience sampling data. _Behavior Research Methods_. Published online August 21, 2023. doi:[https://doi.org/10.3758/s13428-023-02194-2](https://doi.org/10.3758/s13428-023-02194-2)
 
 ### BibTeX:
 ```
