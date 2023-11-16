@@ -9,6 +9,7 @@
     - [Setting up studies](Setting-up-studies)
       * [Study description](Study-description)
       * [Edit Questionnaire](Edit-Questionnaire)
+      * [Questionnaire items](Questionnaire-Items)
       * [Availability and runtime](Availability-and-runtime)
       * [Edit triggers](Edit-triggers)
       * [Create charts](Create-charts)
