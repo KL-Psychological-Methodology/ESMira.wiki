@@ -36,13 +36,14 @@ For selecting and uploading a picture from the phone storage.
 A Likert scale with dots. See [Wikipedia](https://en.wikipedia.org/wiki/Likert_scale).
 
 ### List (multiple choice)
-A list where the user can choose **several items** out of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems. All items chosen will be saved as text (concatenated with ";") in the data file.
+A list where the user can choose **several items** out of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems. Additionally, to the usual column, (which will be saved as text (concatenated with ";")) the data file will have one additional column for each item option which will either be empty or have "1" (which will be named: [item name]~[option name]).
 
 ### List (single choice)
 A list where the user can choose **one item** out of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems. The item that was chosen will be saved as text in the data file.
 
 ### List of bluetooth devices
-Creates an anonymized list of bluetooth devices (Bluetooth low energy) that are nearby. After pressing a button this item scans for one minute and then saves a list of found hashed device ids and RSSI values in a JSON format (Note: the device names on iOS and Android are **not** comparable).
+Creates an anonymized list of bluetooth devices (Bluetooth low energy) that are nearby. After pressing a button this item scans for one minute and then saves a list of found hashed device ids and RSSI values in a JSON format.
+> **Note**: The device names from iOS and Android are **not** comparable
 
 ### Number input
 An item where the participant can input a number (positive or negative). You can set if decimal numbers are allowed by ticking "Allow decimals".
