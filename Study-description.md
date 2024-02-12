@@ -4,6 +4,8 @@ Change various descriptive settings of the study. These include:
 
 **Title**: The title of the study
 
+**Study tag**: An internal tag to distinguish studies beyond the title. This is only shown in the study list on the web server (i.e., not directly displayed to participants). For example, this can be used to distinguish two studies with identical titles in the study list.
+
 **Contact email**: An email address participants can use to contact the researcher. It will be shown in the web version (at the top right of the study page) and in the app.
 
 **Description**: A description of the study that will be shown in the web version and in the app before participants are able to join the study.
