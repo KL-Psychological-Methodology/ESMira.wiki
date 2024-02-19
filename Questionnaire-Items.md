@@ -52,7 +52,7 @@ An item where the participant can input a number (positive or negative). You can
 Record audio and transfer the file to the server.
 
 ### Share item
-Shows a button that opens a link in the browser when pressed. In the url the phrase "\[\[USER_ID\]\]" will be replaced with the participant's user id. Saves "1" when the button was pressed.
+Shows a button that opens a link in the browser when pressed. In the url the phrase `[[USER_ID]]` will be replaced with the participant's user id. Saves "1" when the button was pressed.
 
 ### Simple text view
 Shows text in the questionnaire. No column will be created in the data file for this item.
