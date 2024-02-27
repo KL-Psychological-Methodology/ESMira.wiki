@@ -36,7 +36,7 @@ For selecting and uploading a picture from the phone storage.
 A Likert scale with dots. See [Wikipedia](https://en.wikipedia.org/wiki/Likert_scale).
 
 ### List (multiple choice)
-A list where the user can choose **several items** out of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems. Additionally, to the usual column, (which will be saved as text (concatenated with ";")) the data file will have one additional column for each item option which will either be empty or have "1" (which will be named: [item name]~[option name]).
+A list where the user can choose **several items** out of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems. Additionally, to the usual column, (which will be saved as text (concatenated with ";")) the data file will have one additional column for each item option which will either be empty or have "1" (which will be named: [item name]~[option number]).
 
 ### List (single choice)
 A list where the user can choose **one item** out of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems. The item that was chosen will be saved as text in the data file.
