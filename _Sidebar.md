@@ -22,5 +22,6 @@
     - [Anonymous Messages](Anonymous-chat-messages)
     - [Data and statistics](Data-and-statistics)
     - [User accounts](User-accounts)
- 
-7. [Help development](Help-development)
+
+7. [Translating ESMira](Translating-ESMira)
+8. [Help development](Help-development)

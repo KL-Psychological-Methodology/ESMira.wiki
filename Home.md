@@ -29,4 +29,8 @@ It is available in the following stores:
 
 ## How to help
 
-Do you want to help to translate ESMira? Are you missing a feature and want to help to develop ESMira? Read more in [Help development](Help-development)
+Do you want to help to translate ESMira? Are you missing a feature and want to help to develop ESMira? 
+
+Read more here:
+- [Translating ESMira](Translating-ESMira)
+- [Help development](Help-development)
