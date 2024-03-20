@@ -18,7 +18,9 @@ Gives two answers from which one can be chosen from.
 Displays a compass for providing the cardinal direction (beware: this value might be inaccurate depending on the calibration of the smartphone).
 
 ### Countdown item
-Counts down from a predefined timeout value. Will save "1" in the data file when the countdown was finished properly. When this item is set to required, the user will not be able to finish the questionnaire until the countdown has finished. 
+Counts down from a predefined timeout value. Will save "1" in the data file when the countdown was finished properly. When this item is set to required, the user will not be able to finish the questionnaire until the countdown has finished.
+
+The visual representation of the countdown depends on the setting of _show value_. If _show value_ is set, the countdown item will display the remaining number of seconds. Otherwise it will show "Countdown running" for the complete duration of the countdown.
 
 ### Date input
 An item where the participant can input a date.
