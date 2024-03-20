@@ -47,6 +47,13 @@ A list where the user can choose **one item** out of predefined options. The app
 Creates an anonymized list of bluetooth devices (Bluetooth low energy) that are nearby. After pressing a button this item scans for one minute and then saves a list of found hashed device ids and RSSI values in a JSON format.
 > **Note**: The device names from iOS and Android are **not** comparable
 
+### Location item
+An item capture location data (e.g., GPS). The result will be saved as a H3 index (see https://h3geo.org/). The item allows to set the resolution the index is calculated at (see https://h3geo.org/docs/core-library/restable). Using lower resolutions can be desirable if you want to preserve participant anonymity, as these indices will only indicate a rough area, as opposed to an exact location. In such a situation we recommend a resolution of 9 as a starting point. At that resolution the index's area is small enough to indicate a specific area within a city, while still being large enough to include multiple regular-sized buildings.
+
+Note that the item first tries to obtain the last known location from the Host OS, and only starts an actual scan if that information is not available or older than five minutes. This means that the exact location used for the calculation of the H3 index may technically outdated by up to five minutes.
+
+After a successful scan participants will see a button displaying their the found index at the specified resolution. When clicked this button opens the page https://wolf-h3-viewer.glitch.me/ in a browser, showing the found index (e.g., https://wolf-h3-viewer.glitch.me/?h3=891e33289a3ffff )
+
 ### Number input
 An item where the participant can input a number (positive or negative). You can set if decimal numbers are allowed by ticking "Allow decimals".
 
