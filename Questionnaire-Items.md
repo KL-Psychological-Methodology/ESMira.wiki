@@ -12,7 +12,7 @@ Most items can be set to forced choice (by ticking "Must be filled out") and can
 Tracks the time (in ms) that either an app or the smartphone in general was active yesterday (creates an additional variable: "X~usageCount" how many times the app was opened / the screen was enabled. -1 if the value was not available).
 
 ### Binary item
-Gives two answers from which one can be chosen from.
+Gives two answers from which one can be chosen. Saves the left option as "0", and the right option as "1".
 
 ### Compass item
 Displays a compass for providing the cardinal direction (beware: this value might be inaccurate depending on the calibration of the smartphone).
