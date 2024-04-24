@@ -3,7 +3,7 @@
 > The features described here are not yet part of the stable version of ESMira-web, so some of the things described here won't appear in the admin interface.
 > The features described here are also not yet published in the current ESMira-app versions available in the Play/App Stores, so even with a testing-version of the server they cannot yet be used in public studies.
 
-# Scripting in ESMira
+***
 
 ESMira has the capability of executing custom scripts at various points to achieve various dynamic effects. This page gives an overview of the scripting system, and how it is integrated in ESMira. For more information on Merlin, ESMira's scripting language, see the [Language Reference page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Merlin-Language-Reference). You can also take a look at the [Examples page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Scripting-Examples) for some concrete examples of applications of this system.
 
