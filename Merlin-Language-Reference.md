@@ -5,7 +5,7 @@
 
 # Merlin Language Reference
 
-ESMira allows you to create some custom behavior through scripts. These scripts are written in _Merlin_, ESMira's own scripting language. This page will give you an overview of the language, which you can use together with the examples to achieve your goal.
+ESMira allows you to create some custom behavior through scripts (see the general [Scripting page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Scripting-in-ESMira). These scripts are written in _Merlin_, ESMira's own scripting language. This page will give you an overview of the language, which you can use together with the [Examples page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Scripting-Examples) to achieve your goal. Also see the [Native Functions page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Merlin-Native-Functions) for an overview of builtin functions you can use in your scripts.
 
 ## Script Structucre
 
