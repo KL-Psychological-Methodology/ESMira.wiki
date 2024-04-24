@@ -3,7 +3,7 @@
 > The features described here are not yet part of the stable version of ESMira-web, so some of the things described here won't appear in the admin interface.
 > The features described here are also not yet published in the current ESMira-app versions available in the Play/App Stores, so even with a testing-version of the server they cannot yet be used in public studies.
 
-# Merlin Native Functions
+***
 
 This is a reference of the builtin functions that can be used in merlin scripts. For general info on scripting in ESMira, see the [Scripting page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Scripting-in-ESMira). For a reference of the Merlin language, see the [Merlin Language Reference](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Merlin-Language-Reference).
 
