@@ -5,7 +5,7 @@
 
 # Merlin Native Functions
 
-This is a reference of the builtin functions that can be used in merlin scripts.
+This is a reference of the builtin functions that can be used in merlin scripts. For general info on scripting in ESMira, see the [Scripting page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Scripting-in-ESMira). For a reference of the Merlin language, see the [Merlin Language Reference](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Merlin-Language-Reference).
 
 ## Accessing Questionnaire Variables
 
