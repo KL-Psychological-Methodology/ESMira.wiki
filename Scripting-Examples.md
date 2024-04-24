@@ -3,8 +3,7 @@
 > The features described here are not yet part of the stable version of ESMira-web, so some of the things described here won't appear in the admin interface.
 > The features described here are also not yet published in the current ESMira-app versions available in the Play/App Stores, so even with a testing-version of the server they cannot yet be used in public studies.
 
-
-# Scripting Examples
+***
 
 This page gathers some examples of common problems that can be solved by scripting. For more information on scripting in ESMira in general, see the [Scripting page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Scripting-in-ESMira). For information on the scripting langue, see the [Merlin Language Reference](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Merlin-Language-Reference).
 
