@@ -6,7 +6,7 @@
 
 # Scripting Examples
 
-This page gathers some examples of common problems that can be solved by scripting.
+This page gathers some examples of common problems that can be solved by scripting. For more information on scripting in ESMira in general, see the [Scripting page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Scripting-in-ESMira). For information on the scripting langue, see the [Merlin Language Reference](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Merlin-Language-Reference).
 
 
 ## Display Item Depending on Response to Other Item
