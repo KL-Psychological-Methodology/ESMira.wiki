@@ -14,6 +14,7 @@
       * [Edit triggers](Edit-triggers)
       * [Create charts](Create-charts)
       * [Calculate sum scores](Calculate-sum-scores)
+      * [Scripting in ESMira](Scripting-in-ESMira)
       * [Languages and random groups](Languages-and-random-groups)
       * [Publication, Links & QR code](Publication-Links--QR-code)
       * [Reward system](Reward-system)
