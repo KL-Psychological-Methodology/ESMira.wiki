@@ -17,7 +17,7 @@ When there are unread messages, its icon will be red instead of blue.
 ## Show data / statistics
 Use this option to download your study data, check the current data of your study in the web viewer or view several statistics about your studies or your users.
 
-Learn more in [Data-and-statistics](Data-and-statistics).
+Learn more in [Data and statistics](Data-and-statistics).
 
 ## Show server statistics
 Shows the server statistics, that are also visible publicly (see [ESMira Website](ESMira-Website#show-server-statistics)).
