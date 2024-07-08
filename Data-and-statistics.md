@@ -140,6 +140,9 @@ Here, you will find a collection of charts detailing monthly and daily page view
 ### Public statistics
 These are the public statistics that can be viewed by everyone who has access to the study.
 
+### Script Logs
+The script logs panel collects both error logs by custom [Merlin scripts](Scripting-in-ESMira), as well as user logs triggered in those scripts. It will be highlighted if unread logs are present.
+
 ### Validate reward code
 <p align="center">
 	<img src="https://raw.githubusercontent.com/KL-Psychological-Methodology/ESMira/main/about/screenshots/reward_check_success.png" alt="ESMira" height="300"/>
