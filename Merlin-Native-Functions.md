@@ -1,11 +1,4 @@
-> [!CAUTION]
-> This wike page is a preview, and was added in preparation for an upcoming feature.
-> The features described here are not yet part of the stable version of ESMira-web, so some of the things described here won't appear in the admin interface.
-> The features described here are also not yet published in the current ESMira-app versions available in the Play/App Stores, so even with a testing-version of the server they cannot yet be used in public studies.
-
-***
-
-This is a reference of the builtin functions that can be used in merlin scripts. For general info on scripting in ESMira, see the [Scripting page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Scripting-in-ESMira). For a reference of the Merlin language, see the [Merlin Language Reference](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Merlin-Language-Reference).
+This is a reference of the builtin functions that can be used in Merlin scripts. For general info on scripting in ESMira, see the [Scripting page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Scripting-in-ESMira). For a reference of the Merlin language, see the [Merlin Language Reference](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Merlin-Language-Reference).
 
 ## Accessing Questionnaire Variables
 
@@ -41,15 +34,26 @@ This function will trigger an invitation to the questionnaire with the specified
 
 This function returns `1` if the operation succeeds, and `0` if it encounters an error.
 
+> [!NOTE]
+> Currently it is not possible to trigger a delayed questionnaire, e.g., a follow-up questionnaire scheduled 15 minutes after filling out a primary questionnaire. Such functionality is planned for future iterations of ESMira/Merlin.
+> For now, use the _trigger_ panel within the _study edit_ options.
+
 **triggerNotification(message)**
 
-This function will trigger a notification with the text passed in `message`. It will return `1` if it succeeds, and `0` if it encounters an error.
+This function will trigger a notification with the text passed in `message`. It will return `1` if it succeeds, and `0` if it encounters an error. Notifications will be sent immediately.
 
 **triggerMessage(message)**
 
-This function will trigger a new message within the anonymous message system, containing the text passed into `message`. The triggered message will appear to come from the researcher.
+This function will trigger a new message within the anonymous message system, containing the text passed into `message`. The triggered message will appear to come from the researcher. Messages will be sent immediately.
 
 This function will return `1` if it succeeds, and `0` if it encounters an error.
+
+> [!NOTE]
+> If you need to notify yourself (instead of creating a message for the participant), use the `log()` function.
+
+**log(message)**
+
+This function will send a log to the server, containing the specified message. This can be used to inform yourself of noteworthy events. E.g., if a participant has filled out a final questionnaire, or if a participant showed a response pattern that is immediately relevant for you.
 
 ## Mathematical functions
 
@@ -77,7 +81,7 @@ Takes in an array and returns the maximum of its elements. If the value passed i
 
 Takes in an array and returns the minimum of its elements. If the value passed in is not an array, the function will return the value unchanged. If any values in the array are not numbers, the function will return `none`.
 
-**variance(arr)**
+**var(arr)**
 
 Takes in an array and returns the variance of its elements. If the value passed in is not an array, the function will return the value unchanged. If any values in the array are not numbers, the function will return `none`. Will also return `none` if the array contains less than 2 elements.
 
@@ -85,8 +89,25 @@ Takes in an array and returns the variance of its elements. If the value passed 
 
 Takes in an array and returns the standard deviation of its elements. If the value passed in is not an array, the function will return the value unchanged. If any values in the array are not numbers, the function will return `none`. Will also return `none` if the array contains less than 2 elements.
 
+**random(from, to)**
+
+Returns a random number between `from` and `to` (inclusive). If a non-integer value is given for either `from` or `to`, this function returns `none`.
+
 ## Array Functions
 
 **any(arr)**
 
 Checks if any array elements are truthy. Returns `1` if at least one element is truthy, returns `0` otherwise. If the argument is anything other than an array, this function will return the argument unchanged.
+
+**size(arr)**
+
+Returns the number of members of an array or object. If the passed value is a `none` value, this function returns `0`. If the passed value is a string or a number, this function returns `1`.
+
+## Utility Functions
+
+**lang()**
+
+Returns the currently used language code.
+
+> [!NOTE]
+> It is not possible to localize scripts, i.e., provide different scripts for different language versions of a study. Thus, if you use _text scripts_ in a localized study, you may want to use the `lang()` function to create the correctly localized string within your script.
