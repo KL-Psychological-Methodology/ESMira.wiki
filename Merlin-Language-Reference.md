@@ -1,10 +1,3 @@
-> [!CAUTION]
-> This wiki page is a preview, and was added in preparation for an upcoming feature.
-> The features described here are not yet part of the stable version of ESMira-web, so some of the things described here won't appear in the admin interface.
-> The features described here are also not yet published in the current ESMira-app versions available in the Play/App Stores, so even with a testing-version of the server they cannot yet be used in public studies.
-
-***
-
 ESMira allows you to create some custom behavior through scripts (see the general [Scripting page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Scripting-in-ESMira) for more info). These scripts are written in _Merlin_, ESMira's own scripting language. This page will give you an overview of the language, which you can use together with the [Examples page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Scripting-Examples) to achieve your goal. Also see the [Native Functions page](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Merlin-Native-Functions) for an overview of builtin functions you can use in your scripts.
 
 ## Script Structucre
