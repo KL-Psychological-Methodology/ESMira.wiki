@@ -25,6 +25,10 @@ The visual representation of the countdown depends on the setting of _show value
 ### Date input
 An item where the participant can input a date.
 
+### Duration item
+
+An item displaying two numeric text fields for hours and minutes. The item ensures that minutes are in the range 0 to 59. The result will be saved as the total number of minutes.
+
 ### Dynamic item
 This item has its own pool of sub items and changes every time the questionnaire was filled out. The items can either be ordered (the first item is shown until questionnaire was filled out, then second item, ... when all items have been shown, the list restarts) or randomized (every time an item is picked at random. Each item is only shown once until all items have been shown).
 
@@ -39,9 +43,11 @@ A Likert scale with dots. See [Wikipedia](https://en.wikipedia.org/wiki/Likert_s
 
 ### List (multiple choice)
 A list where the user can choose **several items** out of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems. Additionally, to the usual column, (which will be saved as text (concatenated with ";")) the data file will have one additional column for each item option which will either be empty or have "1" (which will be named: [item name]~[option number]).
+If the option "allow option other" is checked, ESMira will automatically add an option "other" to the end of the list when displaying it to participants. If thes option is selected, a text field will appear where participants can enter an appropriate response, which is then saved in a column [item name]~other.
 
 ### List (single choice)
 A list where the user can choose **one item** out of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems. The item that was chosen will be saved as text in the data file.
+If the option "allow option other" is checked, ESMira will automatically add an option "other" to the end of the list when displaying it to participants. If thes option is selected, a text field will appear where participants can enter an appropriate response, which is then saved in a column [item name]~other.
 
 ### List of bluetooth devices
 Creates an anonymized list of bluetooth devices (Bluetooth low energy) that are nearby. After pressing a button this item scans for one minute and then saves a list of found hashed device ids and RSSI values in a JSON format.
