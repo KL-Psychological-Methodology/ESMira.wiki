@@ -85,7 +85,7 @@ Run the server:
 
 * Node.Js, which comes with npm and is used to build the project.
 * A webserver with PHP:
-  * (easiest) Either an apache web server via _Docker_
+  * (easiest) Either an apache web server via [Docker](https://www.docker.com/products/docker-desktop/)
   * or any web server with PHP (e.g. [XAMPP](https://www.apachefriends.org/de/index.html) on Windows).
 
 ### Getting started
