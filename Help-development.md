@@ -70,7 +70,7 @@ The server consists of:
 ESMira does not use an external database. All data is saved into a folder called _esmira_data_ and can be found in the _dist_ folder.
 
 
-### TLDR
+### TLDR (summary)
 
 Install the server:
 1. Create [`esmira/docker-compose-dev.yml`](docker-compose-dev.yml)
@@ -86,7 +86,7 @@ Run the server:
 * Node.Js, which comes with npm and is used to build the project.
 * A webserver with PHP:
   * (easiest) Either an apache web server via _Docker_
-  * any web server with PHP (e.g. [XAMPP](https://www.apachefriends.org/de/index.html) on Windows).
+  * or any web server with PHP (e.g. [XAMPP](https://www.apachefriends.org/de/index.html) on Windows).
 
 ### Getting started
 
