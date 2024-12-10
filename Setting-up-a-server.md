@@ -80,7 +80,7 @@ Then restart apache2 by running (with root privileges):
 service apache2 restart
 ```
 
-### nginx server
+### Nginx server
 > (this section has only partly been tested and probably can be improved - we would be happy to receive feedback :) ).
 
 In your vhost configuration in `/etc/nginx/sites-available/000-default` (depending on your setup, you might have to change the vhost file that is responsible for ESMira) add the following lines in the `server {` section:
@@ -91,35 +91,35 @@ In your vhost configuration in `/etc/nginx/sites-available/000-default` (dependi
 location / {
 	# www.example.com/1234
 	if ($request_uri ~ "\d$"){
-		rewrite ^/(\d+)$ /index.php?id=$1 break;
+		rewrite ^/(\d+)$ /index.php?id=$1 last;
 	}
 	
 	# www.example.com/KEY
-	rewrite ^/([a-zA-Z][a-zA-Z0-9]+)$ /index.php?key=$1 break;
+	rewrite ^/([a-zA-Z][a-zA-Z0-9]+)$ /index.php?key=$1 last;
 	
 	# www.example.com/1234-KEY
-	rewrite ^/(\d+)-([a-zA-Z][a-zA-Z0-9]+)$ /index.php?id=$1&key=$2 break;
+	rewrite ^/(\d+)-([a-zA-Z][a-zA-Z0-9]+)$ /index.php?id=$1&key=$2 last;
 }
 
 #to app instructions
 location /app {
 	# www.example.com/app-1234
-	rewrite ^/app-(\d+)$ /index.php?id=$1&app_install break;
+	rewrite ^/app-(\d+)$ /index.php?id=$1&app_install last;
 	
 	# www.example.com/app-KEY
-	rewrite ^/app-([a-zA-Z][a-zA-Z0-9]+)$ /index.php?key=$1&app_install break;
+	rewrite ^/app-([a-zA-Z][a-zA-Z0-9]+)$ /index.php?key=$1&app_install last;
 	
 	# www.example.com/app-1234-KEY
-	rewrite ^/app-(\d+)-([a-zA-Z][a-zA-Z0-9]+)$ /index.php?id=$1&key=$2&app_install break;
+	rewrite ^/app-(\d+)-([a-zA-Z][a-zA-Z0-9]+)$ /index.php?id=$1&key=$2&app_install last;
 }
 
 # to questionnaire
 location /survey {
 	# www.example.com/survey-12345
-	rewrite ^/survey-(\d+)$ /index.php?qid=$1 break;
+	rewrite ^/survey-(\d+)$ /index.php?qid=$1 last;
 	
 	# www.example.com/survey-12345-KEY
-	rewrite ^/survey-(\d+)-([a-zA-Z][a-zA-Z0-9]+)$ /index.php?qid=$1&key=$2 break;
+	rewrite ^/survey-(\d+)-([a-zA-Z][a-zA-Z0-9]+)$ /index.php?qid=$1&key=$2 last;
 }
 
 
@@ -128,7 +128,7 @@ location /api {
 	client_max_body_size 0;
     
 	# Fallback in case we ever want to replace the php backend:
-	rewrite ^/api/([^.]+)$ /api/$1.php break;
+	rewrite ^/api/([^.]+)$ /api/$1.php last;
 }
 
 # Deny access to backend files and esmira_data
