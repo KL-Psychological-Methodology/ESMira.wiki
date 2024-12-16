@@ -103,6 +103,10 @@ Checks if any array elements are truthy. Returns `1` if at least one element is 
 
 Returns the number of members of an array or object. If the passed value is a `none` value, this function returns `0`. If the passed value is a string or a number, this function returns `1`.
 
+**filterNone(arr)**
+
+Filters `none` values from an array. If an array is passed in, this function returns a copy of the array without `none` values. E.g., the input `[1, none, 2, 3, none, 4]` would return `[1, 2, 3, 4]`. If any other type is passed in, the function returns the argument unchanged.
+
 ## Utility Functions
 
 **lang()**
