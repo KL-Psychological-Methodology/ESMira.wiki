@@ -130,7 +130,7 @@ The following table shows the available operators, listed from highest to lowest
 | `f() >> g()` | Function pipe operator. Inserts the result of `f()` as the first argument of `g()`, making it equivalent to `g(f())`. Multiple functions can be chained with this operator, and will be evaluated left to right. |
 | `!x` `-x` | Boolean not and unary negation.As Merlin lacks a boolean type, the boolean not will invert the truthiness of a numeric value by setting any non-zero number to `0`, and setting a `0` to `1`. |
 | `x:y` `x:y:z` | Sequence operator. Creates a an array of sequential numbers from `x` to `y` (inclusive). Perdefault, the step size is `1`, but it can also be specified with `z`. If the step size is too big for the sequence to end on `y`, the sequence will extend end with the next number after `y`. `z` must be positive. A descending sequence can be created by specifying a `y` smaller than `x`. |
-| `x * y` `x \ y` | Multiplication and Division. |
+| `x * y` `x / y` | Multiplication and Division. |
 | `x + y` `x - y` `x .. y` | Addition, Subtraction, and Concatenation. The concatenation operator can concatenate two strings or two arrays. If left operand is an array and the right operand is not, the right operand will be appended to the array. Addition of two non-numeric strings also results in concatenation. |
 | `x > y` `x >= y` `x < y` `x <= y` | Comparison. |
 | `x == y` `x != y` | Equality. |
