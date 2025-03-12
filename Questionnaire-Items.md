@@ -11,6 +11,16 @@ Most items can be set to forced choice (by ticking "Must be filled out") and can
 ### App usage tracking
 Tracks the time (in ms) that either an app or the smartphone in general was active yesterday (creates an additional variable: "X~usageCount" how many times the app was opened / the screen was enabled. -1 if the value was not available).
 
+### Ambient light
+
+(Android only, not yet released in the ESMira app)
+Measures the current ambient light level via the device's light sensor (in lux).
+
+### Battery level
+
+(Not yet released in the ESMira app)
+Measures the current battery level of the device. Also indicates the charging state in an additional variable ("X~charging"), which will be 1 if the device is currently being charged, and 0 otherwise.
+
 ### Binary item
 Gives two answers from which one can be chosen. Saves the left option as "0", and the right option as "1".
 
