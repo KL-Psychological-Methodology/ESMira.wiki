@@ -9,6 +9,8 @@ This is a collection of our own experiences and best practices that might be hel
 #### Be aware of limitations for notifications
 When using notifications, be aware that iOS has a hard limit of 64 notifications that can be pre-scheduled. For that reason, ESMira will try to never schedule more than 55 notifications at the same time (this includes each time of day in a schedule, each random notification when time of day are randomized and additional reminders that are set per notification). Read [Number of scheduled actions](Smartphone-app-overview#number-of-scheduled-actions) for more information.
 
+Also, if your study does not require continuous interactions by participants (i.e. ESMira is not be opened for more than two weeks) the operating system might suspend all automatic background processes and notifications for ESMira. For more information and solutions read [Notifications stop working when there was a break](#notifications-are-not-working-for-some-participants)
+
 #### Always test your study design beforehand - on iOS and Android
 Please be aware that ESMira comes with no warranties and most of its features were developed with specific study designs in mind and might have not been tested in specific setups. When creating a new study, we recommend to run through the whole study as a participant yourself at least once to make sure everything works as expected. If possible, do that on Android and iOS since features might behave differently (or have bugs, we are not aware of).
 
@@ -47,9 +49,13 @@ This is a common problem that all Android app developers face. It is caused by m
 
 The only upside is, that in recent years manufacturers have become much less aggressive with their "app killers" and the trend seems to be to (slowly) stop using those cheaty tactics altogether.
 
+### ESMira stopped working when there was a break in the study
+On both Android and iOS, when the user has not opened an app for more than two weeks, the operating system may decide to suspend all background processes and notifications for that app until it has been opened (by the user) again. This means, if you have a significant break in your study where the user does not have to interact with ESMira for more than two weeks, ESMira might temporarily stop working (no notifications, incoming messages or study updates). Unfortunately, the time until this suspension happens, is not fixed and varies between phones, models and operating system so it is difficult to predict.
+You can circumvent this behavior by making sure participants have to open ESMira occasionally. This can be best achieved by adding a "dummy questionnaire" to your study that can be filled out quickly and has regular (e.g. weekly) notifications.
+
 ### The same data entries are stored multiple times
 The general approach is rather to save data multiple times then not to save them at all. Following this, the mobile app will upload its data repeatedly until it is absolutely sure all entries were stored without any errors. This can lead to data being sent to the server multiple times, even though they are already stored properly. Common reasons for that are:
-* There was a hiccup in the internet connection: ~~This can sometimes happen.~~ ESMira should be able to tell if an entry was already stored properly and prevent these kind of duplicates.
+* There was a hiccup in the internet connection: ESMira should be able to tell if an entry was already stored properly and prevent these kind of duplicates.
 * The server was able to save data properly but ran into another error. Please follow the steps in [Data are not saved](Data-are-not-saved)
 
 ### What to do when there is an unexpected drop in filled out questionnaires
