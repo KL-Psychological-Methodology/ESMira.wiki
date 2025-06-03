@@ -2,7 +2,7 @@
 
 1. [ESMira Website](ESMira-Website)
 2. [App overview](Smartphone-app-overview)
-3. [Setting up a server](server-setup/Setting-up-a-server)
+3. [Setting up a server](Setting-up-a-server)
 4. [Conditions for using ESMira](Conditions-for-using-ESMira)
 5. [Best practices and common problems](Best-practices-and-common-problems)
 6. [The web interface](The-admin-interface)
