@@ -1,6 +1,14 @@
 ESMira is meant to be set up very easily and without much technical knowledge required.
 Additionally, there are very little requirements and ESMira should work on most servers out of the box.
 
+## Prerequisites: TLS certificate (HTTPS)
+A TLS certificate makes sure your server can be accessed via https:// (in contrast to http://).
+If ESMira is installed on a server that has been set up professionally, then you don't have to worry about TLS since it is part of a web server setup by default.
+
+If you are setting up your server by yourself, the easiest and widely recommended way is using a [LetsEncrypt](https://letsencrypt.org/getting-started/ certificate via [Certbot](https://certbot.eff.org/).
+
+## Installing ESMira
+
 We offer two methods for installation.
 Pick the one you are most familiar with.
 If you already have a PHP server running, we advise you to follow the native installation. Choose Docker if it is already set-up on your server. Otherwise, it does not really matter. Both should only take a few minutes to set up. And both can be updated very easily using the web interface.
@@ -215,6 +223,9 @@ ESMira can update itself automatically through the web interface. All you need t
 
 ### Using a Self signed certificate
 Unfortunately Android apps are not able to connect to servers using a self-signed certificate. If you want participants using Android smartphones be able to participate in your study, we recommend using <https://letsencrypt.org/> instead.
+
+### Scanning QR codes from my server do not work
+This is most likely caused because your server does not have a TLS certificate and can not be accessed via HTTPS. Please have a look at [Prerequisites: TLS certificate (HTTPS)](#prerequisites-tls-certificate-https)
 
 ### When trying to initialize ESMira the server has an error (`Writing the file /.../config.php failed`)
 Most likely this is caused because ESMira does not have sufficient permissions. Are you sure you have done [Step 3: Set the correct file permissions](#step-3-set-the-correct-file-permissions) properly?
