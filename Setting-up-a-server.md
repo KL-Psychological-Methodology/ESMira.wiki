@@ -39,7 +39,7 @@ Make sure that PHP has write access to all files you just copied.
 On most UNIX systems (e.g. Linux or macOS) it is sufficient to just change the file owner **of all the folders and files that you just copied** to `www-data`. On Windows, this step is probably not needed.
 
 ### Almost done!
-Your server has been installed. Now, you need to set up your admin account. Continue at [Complete the setup](Complete-the-setup).
+Your server has been installed. Now, you need to set up your admin account. Continue at [Complete the setup](#complete-the-setup).
 
 You should also check [Optional steps for specific server setups](Optional-steps-for-specific-server-setups) before you finish.
 
@@ -47,7 +47,8 @@ You should also check [Optional steps for specific server setups](Optional-steps
 ## Installation through Docker
 
 > [!NOTE]
-> This will set up a docker container with an Apache server that runs PHP and has the according ESMira files already downloaded automatically.
+
+> Internally, the docker container is an Apache server that runs PHP and has the already downloaded the according ESMira files.
 
 In case Docker is not already installed on your system follow these instructions:
 https://docs.docker.com/engine/install/
@@ -69,7 +70,7 @@ docker compose up -d
 ```
 
 ### Almost done!
-Your server has been installed. Now, you need to set up your admin account. Continue at [Complete the setup](Complete-the-setup).
+Your server has been installed. Now, you need to set up your admin account. Continue at [Complete the setup](#complete-the-setup).
 
 ## Complete the setup
 
