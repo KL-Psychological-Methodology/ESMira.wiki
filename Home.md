@@ -5,7 +5,7 @@ Welcome to the Wiki page of ESMira. These resources are meant to assist you in w
 Before you can run your own studies, you need to set up an ESMira server (where you set up studies and data of your participants will be transferred to). ESMira is designed to be set up with very little knowledge and low requirements, meaning, that you should be able to have your own ESMira up and running in a matter of minutes.
 The smartphone app (Android and iOS) is not bound to any webserver. This means that you can use the existing app from the App Store for your server.
 
-Follow this simple [Step-by-step-tutorial](server-setup/Setting-up-a-server.md).
+Follow this simple [Step-by-step-tutorial](server-setup/Setting-up-a-server).
 
 Next, you should read [Conditions for using ESMira](Conditions-for-using-ESMira) and [The admin interface](The-admin-interface). Also, before you conduct your own study, have a look at [Best practices for ESMira studies](Best-practices-for-ESMira-studies).
 
