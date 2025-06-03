@@ -55,10 +55,9 @@ You should also check [Optional steps for specific server setups](Optional-steps
 ## Installation through Docker
 
 > [!NOTE]
-
 > Internally, the docker container is an Apache server that runs PHP and has the already downloaded the according ESMira files.
 
-In case Docker is not already installed on your system follow these instructions:
+In case Docker is not already installed on your system, follow these instructions:
 https://docs.docker.com/engine/install/
 
 Create a new directory and move there:
