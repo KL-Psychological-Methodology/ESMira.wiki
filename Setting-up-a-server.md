@@ -5,7 +5,7 @@ Additionally, there are very little requirements and ESMira should work on most 
 ## Installing ESMira
 
 ### Prerequisites: TLS certificate (HTTPS)
-A TLS certificate makes sure your server can be accessed via https:// (in contrast to http://).
+A TLS certificate makes sure your server can be accessed via _https://_ (in contrast to _http://_).
 If ESMira is installed on a server that has been set up professionally, then you don't have to worry about TLS since it is part of a web server setup by default.
 
 If you are setting up your server by yourself, the easiest and widely recommended way is using a [LetsEncrypt](https://letsencrypt.org/getting-started/) certificate via [Certbot](https://certbot.eff.org/).
@@ -13,7 +13,7 @@ If you are setting up your server by yourself, the easiest and widely recommende
 ### Installation
 We offer two methods for installation.
 Pick the one you are most familiar with.
-If you already have a PHP server running, we advise you to follow the native installation. Choose Docker if it is already set-up on your server. Otherwise, it does not really matter. Both should only take a few minutes to set up. And both can be updated very easily using the web interface.
+If you have a server that already has PHP installed, we advise you to follow the native installation. Choose Docker if it is already set-up on your server. If your server has neither PHP nor Docker preinstalled, we recommend installing Docker since its installation usually takes less effort. Otherwise, it does not really matter. Both should only take a few minutes to set up.
 
 - [Native PHP installation](Native-PHP-installation)
 - [Using Docker](Installation-through-docker)
