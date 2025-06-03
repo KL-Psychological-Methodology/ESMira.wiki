@@ -5,7 +5,7 @@ Additionally, there are very little requirements and ESMira should work on most 
 A TLS certificate makes sure your server can be accessed via https:// (in contrast to http://).
 If ESMira is installed on a server that has been set up professionally, then you don't have to worry about TLS since it is part of a web server setup by default.
 
-If you are setting up your server by yourself, the easiest and widely recommended way is using a [LetsEncrypt](https://letsencrypt.org/getting-started/ certificate via [Certbot](https://certbot.eff.org/).
+If you are setting up your server by yourself, the easiest and widely recommended way is using a [LetsEncrypt](https://letsencrypt.org/getting-started/) certificate via [Certbot](https://certbot.eff.org/).
 
 ## Installing ESMira
 
