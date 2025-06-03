@@ -11,7 +11,7 @@ If you already have a PHP server running, we advise you to follow the native ins
 ## Native installation (PHP server needed)
 
 Its minimal requirements are:
-- PHP 7.4 or greater.
+- PHP 7.4 or greater ([How to install PHP](https://www.php.net/manual/en/install.php)).
 - PHP needs write access in the file system (which it usually has).
 - For an easy setup: Support for .htaccess files (See [below](#Optional-steps-for-specific-server-setups) for a setup without .htaccess).
 
@@ -48,6 +48,9 @@ You should also check [Optional steps for specific server setups](Optional-steps
 
 > [!NOTE]
 > This will set up a docker container with an Apache server that runs PHP and has the according ESMira files already downloaded automatically.
+
+In case Docker is not already installed on your system follow these instructions:
+https://docs.docker.com/engine/install/
 
 Create a new directory and move there:
 ```shell
