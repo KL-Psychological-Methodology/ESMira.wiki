@@ -92,7 +92,7 @@ An item where the participant can input text.
 An item where the participant can input a time of day. Its value can either be saved in the data file as text (e.g. "02:30") or as accumulated minutes (e.g. "150").
 
 ### Video
-Embeds a webpage with an embedded video from an external source inside the questionnaire. Be aware that the video will be loaded as a frame inside the app (or webpage). That means you can not embed the video directly but must provide a link to a webpage that embeds the video (e.g., for a video on Youtube go to _Share_ and use the Link within the _Embed_ option, such as https://www.youtube.com/embed/dQw4w9WgXcQ?si=AA6eDfUqjXZjG4jO). If loading the video was successful, the item variable will be 1. Otherwise, it will be 0.
+Embeds a webpage with an embedded video from an external source inside the questionnaire. Be aware that the video will be loaded as a frame inside the app (or webpage). That means you can not embed the video directly but must provide a link to a webpage that embeds the video. E.g., for a video on Youtube go to _Share_ and use the Link within the _Embed_ option, such as https://www.youtube.com/embed/dQw4w9WgXcQ?si=AA6eDfUqjXZjG4jO (Note that some videos, such as the one in this link are not embeddable, usually due to copyright restrictions). If loading the video was successful, the item variable will be 1. Otherwise, it will be 0.
 
 ### Visual analogue scale
 A scale representing 0 to 100 from left to right.
