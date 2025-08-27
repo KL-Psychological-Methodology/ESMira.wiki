@@ -29,7 +29,7 @@ Three different types of urls are generated:
 A page that shows the [study information](Study-description) and a list of all available questionnaires.
 This url has three possible formats:
 * `https://example.com/[STUDY ID]`: When the study does not use any access key.
-* `https://example.com/[ACCESS KEY]` or `https://example.com/[STUDY ID]-[ACCESS KEY]`: The only difference between the two is that the latter will always lead to the specific study. The first will as well except when another study with the same access key exists. Then it will lead to a list of all studies with that access key.
+* `https://example.com/[ACCESS KEY]` or `https://example.com/[STUDY ID]-[ACCESS KEY]` (see [Difference between Links](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Publication-Links--QR-code/#difference-between-links-with-access-key-and-links-with-study-id) section.)
 
 #### App installation instructions
 > **Examples:**\
@@ -41,7 +41,7 @@ A page with automatically generated instructions on how to install the ESMira ap
 This url has three possible formats:
 * `https://example.com/app-[STUDY ID]`: When the study does not use any access key.
 * `https://example.com/app-[ACCESS KEY]` or \
-  `https://example.com/app-[STUDY ID]-[ACCESS KEY]`: The only difference between the two is that the latter will always lead to the specific study. The first will as well except when another study with the same access key exists. Then it will lead to a list of all studies with that access key.
+  `https://example.com/app-[STUDY ID]-[ACCESS KEY]` (see [Difference between Links](https://github.com/KL-Psychological-Methodology/ESMira/wiki/Publication-Links--QR-code/#difference-between-links-with-access-key-and-links-with-study-id) section.)
 
 #### Direct link to a specific questionnaire
 > **Examples:**\
@@ -54,3 +54,7 @@ This url has two possible formats:
 * `https://example.com/survey-[STUDY ID]-[ACCESS KEY]`: When the study needs an access key.
 
 > **Note**: If the web version is disabled in [Availability and runtime](Availability-and-runtime), all links will automatically lead to the "App installation instructions".
+
+### Difference between Links with Access Key and Links with Study Id
+
+If you specify an access key you will have two link formats to choose from, links including just the access key (e.g., `https://example.com/app-[ACCESS KEY]`) or links including both the access key and the study id (e.g., `https://example.com/app-[STUDY ID]-[ACCESS KEY]`). The difference is that the latter will always lead to the specific study. The link including only the access key may work differently, depending on whether there are multiple published studies with that access key on the server or not. If this study is the only study with that particular access key, then both links work the same way. If there are multiple studies then the link containing just the access key will lead to a list of those studies the user can pick from (both on the server and in the application).
