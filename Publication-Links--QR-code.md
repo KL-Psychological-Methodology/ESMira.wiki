@@ -55,6 +55,12 @@ This url has two possible formats:
 
 > **Note**: If the web version is disabled in [Availability and runtime](Availability-and-runtime), all links will automatically lead to the "App installation instructions".
 
+### Fallback parameter
+
+If your server is set up to use the [Fallback System](Fallback-System) (and your study is not set to opt-out of it), then some of the links include a fallback parameter. The resulting link will have `?fallback=[FALLBACK DATA]` appended, e.g. `https://example.com/app-[STUDY ID]?fallback=[FALLBACK DATA]`. If you do not see this parameter, then your server most likely does not have a fallback set up.
+
+The link will work with or without that parameter, as browsers will simply ignore it. However, the benefit of including it is that the ESMira smartphone application is capable of using the data in that parameter to retrieve the study configuration from the fallback server in case the server is not reachable.
+
 ### Difference between Links with Access Key and Links with Study Id
 
 If you specify an access key you will have two link formats to choose from, links including just the access key (e.g., `https://example.com/app-[ACCESS KEY]`) or links including both the access key and the study id (e.g., `https://example.com/app-[STUDY ID]-[ACCESS KEY]`). The difference is that the latter will always lead to the specific study. The link including only the access key may work differently, depending on whether there are multiple published studies with that access key on the server or not. If this study is the only study with that particular access key, then both links work the same way. If there are multiple studies then the link containing just the access key will lead to a list of those studies the user can pick from (both on the server and in the application).
