@@ -3,7 +3,7 @@ ESMira is (and will be) completely open source and free for anyone to use (as lo
 But we kindly ask you to cite [ESMira's publication](https://doi.org/10.3758/s13428-023-02194-2) in all your works where ESMira has been used:
 
 ### APA:
-Lewetz, D., Stieger, S. (2023). ESMira: A decentralized open-source application for collecting experience sampling data. _Behavior Research Methods_. https://doi.org/10.3758/s13428-023-02194-2
+Lewetz, D., Stieger, S. (2024). ESMira: A decentralized open-source application for collecting experience sampling data. _Behavior Research Methods_, _56_, 4421-4434. https://doi.org/10.3758/s13428-023-02194-2
 
 ### AMA:
 Lewetz D, Stieger S. ESMira: A decentralized open-source application for collecting experience sampling data. _Behavior Research Methods_. Published online August 21, 2023. doi:[https://doi.org/10.3758/s13428-023-02194-2](https://doi.org/10.3758/s13428-023-02194-2)
@@ -20,8 +20,10 @@ Lewetz D, Stieger S. ESMira: A decentralized open-source application for collect
 	language = {en},
 	journal = {Behavior Research Methods},
 	author = {Lewetz, David and Stieger, Stefan},
-	month = aug,
-	year = {2023},
+	volume = {56},
+        number = {6},
+        pages = {4421--4434}
+	year = {2024},
 	keywords = {Ambulatory assessment, Android, Decentralized, Ecological momentary assessment, iOS, Open-source, Smartphones},
 }
 ```
