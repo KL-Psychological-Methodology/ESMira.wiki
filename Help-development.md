@@ -1,7 +1,9 @@
 # Translations
-If you want to help us fine tune our translations you can do that at [https://translate.jodli.dev/projects/esmira/](https://translate.jodli.dev/projects/esmira/).
+If you want to help us fine-tune our translations, you can do that at [https://translate.jodli.dev/projects/esmira/](https://translate.jodli.dev/projects/esmira/).
 If you want to translate ESMira into a new language, you are very welcome to. Please contact us via the [discussion forum](https://github.com/KL-Psychological-Methodology/ESMira/discussions), and we will unlock your language right away!
 
+# Plugins
+For specialised features, you can create your own [plugin for ESMira](ESMira-plugins#create-a-plugin).
 
 # Developing ESMira
 
@@ -30,19 +32,19 @@ The smartphone apps can be divided into three parts:
 1. Download and install Android Studio from <https://developer.android.com/studio>
   (you also need it, if you only want to test the iOS app).
   
-2. **(Only needed for iOS)** Start Android Studio. In the welcome screen select _Configure_>_Plugins_. Then select the _Marketplace_ tab, type "Kotlin Multiplatform Mobile" into the search field and install the plugin.
+2. **(Only needed for iOS)** Start Android Studio. On the welcome screen select _Configure_>_Plugins_. Then select the _Marketplace_ tab, type "Kotlin Multiplatform Mobile" into the search field and install the plugin.
 
 3. **(Only needed for iOS)** Install Xcode from the App store of your Mac.
    
 4. Clone the project from <https://github.com/KL-Psychological-Methodology/ESMira-apps>
    
-5. For Android: Open the project that is located in _ESMira-apps/androidApp_.
+5. For Android: Open the project located in _ESMira-apps/androidApp_.
    
-6. For iOS: Open the project that is located in _ESMira-apps/iosApp_.
+6. For iOS: Open the project located in _ESMira-apps/iosApp_.
 
 ### Structure
 
-In the ESMira-apps folder there are three sub folders:
+In the ESMira-apps folder there are three subfolders:
 
 * **androidApp**: This is the Android app. Open this folder with Android Studio. It mainly includes code for the UI.
 * **iosApp**: This the iOS app. Open this folder with Xcode. It mainly includes code for the UI.
@@ -51,9 +53,9 @@ In the ESMira-apps folder there are three sub folders:
 
 ### Making changes to the _sharedCode_ library
 If you are not doing purely decorative changes, you will most likely have to make changes to the _sharedCode_ which is used by both Android and iOS.
-The sharedCode library is compiled via gradle and included into the Android project which means it is easiest if you open the Android app with Android Studio.
+The sharedCode library is compiled via Gradle and included in the Android project, which means it is easiest if you open the Android app with Android Studio.
 
-The _sharedCode_ has three sub-modules:
+The _sharedCode_ has three submodules:
 * **commonMain**: This is where most of the magic happens. You also find a file called _common.kt_. Some functions or classes are used in commonMain but need to be implemented differently on iOS and Android. These are marked with an _expect_ modifier. Their actual implementation can be found in androidMain and iosMain ([more information](https://kotlinlang.org/docs/mpp-connect-to-apis.html)).
 * **androidMain**: The _actual_ implementation of expect functions / classes for Android ([more information](https://kotlinlang.org/docs/mpp-connect-to-apis.html)).
 * **iosMain**: The _actual_ implementation of expect functions / classes for iOS ([more information](https://kotlinlang.org/docs/mpp-connect-to-apis.html)).
@@ -119,7 +121,7 @@ Open a terminal, cd to your git directory (ESMira-web) and run: `docker compose 
 
 ### Structure
 
-The ESMira-web folder has the following sub-folders:
+The ESMira-web folder has the following subfolders:
 
 * **build_configs**: All configurations for the build process are in there.
 * **dist**: This is where the web application will be built to. Do not make changes in here as they will be automatically overwritten.
@@ -130,7 +132,7 @@ The ESMira-web folder has the following sub-folders:
 # Good to know
 
 ## Developer mode
-You can enable the developer mode in the ESMira app to get access to some additional features. To enable it, tap the gear icon at the top right of the starting screen. Then select "About ESMira". In the following screen tap the ESMira icon 10 times until a dialog shows up that asks for a password. There, you enter "Jaynestown" and press OK.
+You can enable the developer mode in the ESMira app to get access to some additional features. To enable it, tap the gear icon at the top right of the starting screen. Then select "About ESMira". On the following screen, tap the ESMira icon 10 times until a dialog shows up that asks for a password. There, you enter "Jaynestown" and press OK.
 
 To disable developer mode, press the ESMira icon 10 times again.
 

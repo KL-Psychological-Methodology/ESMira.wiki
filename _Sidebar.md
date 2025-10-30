@@ -23,7 +23,7 @@
     - [Anonymous Messages](Anonymous-chat-messages)
     - [Data and statistics](Data-and-statistics)
     - [User accounts](User-accounts)
-1. [PHP Script Hooks](PHP-Script-Hooks)
+1. [ESMira Plugins](ESMira-plugins)
 1. [Translating ESMira](Translating-ESMira)
 1. [Fallback System](Fallback-System)
 1. [Help development](Help-development)
