@@ -48,6 +48,7 @@ sections/
 The `metadata.json` file is the heart of each plugin. It contains overall information about the plugin as well as data that is needed to update the plugin.
 The allowed fields are:
 - `name` - The name of the plugin.
+- `pluginId` - A unique string that identifies the plugin. Must only contain letters, numbers, or underscores.
 - `version` - The version of the plugin (in semVer format).
 - `downloadUrl` - The URL where the zip file of this plugin can be downloaded from. Used to download updated versions of the plugin (ESMira first loads the newest metadata.json via `metadataUrl`, and if `version` is different, it extracts the `downloadUrl` from the new metadata.json to download the zip file)
 - `metadataUrl` - The URL to the metadata.json of the newest version of the plugin. Used to check for new versions of the plugin.
