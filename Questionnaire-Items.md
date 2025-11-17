@@ -19,7 +19,7 @@ Measures the current ambient light level via the device's light sensor (in lux).
 ### Battery level
 
 (Not yet released in the ESMira app)
-Measures the current battery level of the device. Also indicates the charging state in an additional variable ("X~charging"), which will be 1 if the device is currently being charged, and 0 otherwise.
+Measures the current battery level of the device in Percent (i.e., an integer value between 0 and 100). Note that on iOS only gives the percentage in 5% increments. The item also indicates the charging state in an additional variable ("X~charging"), which will be 1 if the device is currently being charged, and 0 otherwise.
 
 ### Binary item
 Gives two answers from which one can be chosen. Saves the left option as "0", and the right option as "1".
