@@ -95,7 +95,7 @@ An item where the participant can input a time of day. Its value can either be s
 Embeds a webpage with an embedded video from an external source inside the questionnaire. Be aware that the video will be loaded as a frame inside the app (or webpage). That means you can not embed the video directly but must provide a link to a webpage that embeds the video. E.g., for a video on Youtube go to _Share_ and use the Link within the _Embed_ option, such as https://www.youtube.com/embed/dQw4w9WgXcQ?si=AA6eDfUqjXZjG4jO (Note that some videos, such as the one in this link are not embeddable, usually due to copyright restrictions). If loading the video was successful, the item variable will be 1. Otherwise, it will be 0.
 
 ### Visual analogue scale
-A scale representing 0 to 100 from left to right.
+A scale representing 1 to 100 from left to right.
 If no default value is used, the scale will initially be empty and when selected, a thumb will appear at the clicked position.
 > **Note**: Be aware that the visual analogue scale behaves slightly different in the fallback version (see [ESMira Website](ESMira-Website#differences-in-the-fallback-version))
 
