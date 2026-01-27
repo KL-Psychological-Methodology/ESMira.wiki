@@ -17,6 +17,8 @@ Download the docker compose file:
 wget https://raw.githubusercontent.com/KL-Psychological-Methodology/ESMira-web/refs/heads/main/docker-compose.yml
 ```
 
+If you want to use ESMira on an ARM based machine (e.g., a Raspberry Pi or other single board computer), you need to edit the compose file accordingly and change `platform: linux/amd64` to `platform: linux/arm64`.
+
 Run the container:
 ```shell
 docker compose up -d
