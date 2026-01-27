@@ -14,7 +14,7 @@ cd ./esmira
 
 Download the docker compose file:
 ```shell
-wget -O https://raw.githubusercontent.com/KL-Psychological-Methodology/ESMira-web/refs/heads/main/docker-compose.yml
+wget https://raw.githubusercontent.com/KL-Psychological-Methodology/ESMira-web/refs/heads/main/docker-compose.yml
 ```
 
 Run the container:
