@@ -49,15 +49,17 @@ Embeds an image from an external source inside the questionnaire. If loading the
 For selecting and uploading a picture from the phone storage.
 
 ### Likert scale
-A Likert scale with dots. See [Wikipedia](https://en.wikipedia.org/wiki/Likert_scale).
+A Likert scale with dots. See [Wikipedia](https://en.wikipedia.org/wiki/Likert_scale). Per default, the scale starts at 1 (i.e., if the leftmost dot is selected, this will result in a 1 in the data file). The start of the scale can be customized if the "use custom start" checkbox is ticked.
 
 ### List (multiple choice)
 A list where the user can choose **several items** out of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems. Additionally, to the usual column, (which will be saved as text (concatenated with ";")) the data file will have one additional column for each item option which will either be empty or have "1" (which will be named: [item name]~[option number]).
 If the option "allow option other" is checked, ESMira will automatically add an option "other" to the end of the list when displaying it to participants. If thes option is selected, a text field will appear where participants can enter an appropriate response, which is then saved in a column [item name]~other.
 
 ### List (single choice)
-A list where the user can choose **one item** out of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems. The item that was chosen will be saved as text in the data file.
-If the option "allow option other" is checked, ESMira will automatically add an option "other" to the end of the list when displaying it to participants. If thes option is selected, a text field will appear where participants can enter an appropriate response, which is then saved in a column [item name]~other.
+A list where the user can choose **one item** out of predefined options. The appearance of this item can vary on different smartphones, browsers or operating systems. If the option "show as dropdown menu" is active, the list will be presented as a dropdown menu, otherwise it will be a list showing all options with radio buttons.
+If the option "allow option other" is checked, ESMira will automatically add an option "other" to the end of the list when displaying it to participants. If this option is selected, a text field will appear where participants can enter an appropriate response, which is then saved in a column [item name]~other.
+
+By default the item that was chosen will be saved as text in the data file. This can be changed with the "save as number" option. If this option is selected, the index of the selected option will be saved. Counting starts at 1 (i.e., the first item is saved as "1"), which can be modified with the option "use custom start" (e.g., if you want to score the item so that the first option is a "0").
 
 ### List of bluetooth devices
 Creates an anonymized list of bluetooth devices (Bluetooth low energy) that are nearby. After pressing a button this item scans for one minute and then saves a list of found hashed device ids and RSSI values in a JSON format.
@@ -95,8 +97,9 @@ An item where the participant can input a time of day. Its value can either be s
 Embeds a webpage with an embedded video from an external source inside the questionnaire. Be aware that the video will be loaded as a frame inside the app (or webpage). That means you can not embed the video directly but must provide a link to a webpage that embeds the video. E.g., for a video on Youtube go to _Share_ and use the Link within the _Embed_ option, such as https://www.youtube.com/embed/dQw4w9WgXcQ?si=AA6eDfUqjXZjG4jO (Note that some videos, such as the one in this link are not embeddable, usually due to copyright restrictions). If loading the video was successful, the item variable will be 1. Otherwise, it will be 0.
 
 ### Visual analogue scale
-A scale representing 1 to 100 from left to right.
+A scale representing a continuous value from from left to right. By default, the left end is 0 and the right end is 100. The right end can be modified by setting "max value" to a positive number. The left end can also be modified with the option "use custom start".
 If no default value is used, the scale will initially be empty and when selected, a thumb will appear at the clicked position.
+> **Note**: It is currently not possible to create a VAS with non-positive upper end. The scale can start above, at, or below zero, but in order to be backwards compatible with historic behavior it cannot end at or below 0. E.g., a VAS from -100 to 0 is not possible, but a VAS from -100 to 100 is.
 > **Note**: Be aware that the visual analogue scale behaves slightly different in the fallback version (see [ESMira Website](ESMira-Website#differences-in-the-fallback-version))
 
 
