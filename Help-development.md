@@ -30,7 +30,7 @@ The smartphone apps can be divided into three parts:
 ### Getting started
 
 1. Download and install Android Studio from <https://developer.android.com/studio>
-  (you also need it, if you only want to test the iOS app).
+  (you also need it if you only want to test the iOS app).
   
 2. **(Only needed for iOS)** Start Android Studio. On the welcome screen select _Configure_>_Plugins_. Then select the _Marketplace_ tab, type "Kotlin Multiplatform Mobile" into the search field and install the plugin.
 
@@ -47,7 +47,7 @@ The smartphone apps can be divided into three parts:
 In the ESMira-apps folder there are three subfolders:
 
 * **androidApp**: This is the Android app. Open this folder with Android Studio. It mainly includes code for the UI.
-* **iosApp**: This the iOS app. Open this folder with Xcode. It mainly includes code for the UI.
+* **iosApp**: This is the iOS app. Open this folder with Xcode. It mainly includes code for the UI.
 * **sharedCode**: This is a shared library which is used in both the Android and iOS app. Most logic and the heavy lifting are done by this library.
 
 
@@ -75,7 +75,7 @@ ESMira does not use an external database. All data is saved into a folder called
 ### TLDR (summary)
 
 Install the server:
-1. Create [`esmira/docker-compose-dev.yml`](docker-compose-dev.yml)
+1. Create [`esmira/docker-compose-dev.yml`](files/docker-compose-dev.yml)
 2. Run `npm install`
 
 Run the server:
@@ -85,7 +85,7 @@ Run the server:
 
 ### Prerequisites
 
-* Node.Js, which comes with npm and is used to build the project.
+* Node.js, which comes with npm and is used to build the project.
 * A webserver with PHP:
   * (easiest) Either an apache web server via [Docker](https://www.docker.com/products/docker-desktop/)
   * or any web server with PHP (e.g. [XAMPP](https://www.apachefriends.org/de/index.html) on Windows).
@@ -99,7 +99,7 @@ Run the server:
 _(Skip this step if you are using your own web server)_
 
 1. In the git directory (ESMira-web) create a subfolder called `esmira`
-2. Download [`docker-compose-dev.yml`](docker-compose-dev.yml) and save it to `esmira/docker-compose-dev.yml`:
+2. Download [`docker-compose-dev.yml`](files/docker-compose-dev.yml) and save it to `esmira/docker-compose-dev.yml`:
 
 > **Note**: This docker compose file is very similar to the official one, except that it builds via the local Dockerfile instead of using a prebuilt image and also uses the local dist folder for its web folder to make sure the ESMira files can be changed on the fly.
 
