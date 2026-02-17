@@ -67,8 +67,6 @@ service apache2 restart
 ```
 
 ### Nginx server
-> (this section has only partly been tested and probably can be improved - we would be happy to receive feedback :) ).
-
 In your vhost configuration in `/etc/nginx/sites-available/000-default` (depending on your setup, you might have to change the vhost file that is responsible for ESMira) add the following lines in the `server {` section:
 
 
