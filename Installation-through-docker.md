@@ -6,6 +6,8 @@
 In case Docker is not already installed on your system, follow these instructions:
 https://docs.docker.com/engine/install/
 
+> This tutorial assumes that you want to install ESMira to `./esmira/`. Replace `./esmira/` with the path to your desired directory. 
+
 ### Step 1: Install ESMira
 
 Create a new directory and move there:
@@ -35,27 +37,24 @@ Depending on your setup, if the Docker container can be accessed directly from t
 
 ### Alternative A: Install the certificate for a reverse proxy
 > [!CAUTION]
-> The default `docker-compose.yml` is using port 80 by default. Port 80 will most likely already be used by your reverse proxy. So you need to change the external (/left) port number in `docker-compose-yml` to something else.
+> The default `docker-compose.yml` is using port 80 by default. Port 80 will most likely already be used by your reverse proxy. So you need to change the external (/left) port number in `docker-compose-yml` to something else. Also, since your reverse proxy instead of the ESMira container is handling TLS, you can remove the port 443 in `docker-compose.yml`.
 
 > [!NOTE]
-> This tutorial is assuming that you are using [LetsEncrypt](https://letsencrypt.org/getting-started/) with [Certbot](https://certbot.eff.org/) and Nginx as a reverse proxy. For any other server please open an [issue](https://github.com/KL-Psychological-Methodology/ESMira/issues), and we will try to figure it out together.
+> This tutorial is assuming that you are using [LetsEncrypt](https://letsencrypt.org/getting-started/) with [Certbot](https://certbot.eff.org/) and Nginx as a reverse proxy. For any other server configuration please open an [issue](https://github.com/KL-Psychological-Methodology/ESMira/issues), and we will try to figure it out together.
 
-Acquire a certificate from LetsEncrypt:
-> [!NOTE]
-> Replace `<DOMAIN-NAME>` with your domain name
+#### Acquire a certificate from LetsEncrypt
+(Replace `[DOMAIN-NAME]` with your domain name):
 
 ```shell
-wget https://raw.githubusercontent.com/KL-Psychological-Methodology/ESMira-web/refs/heads/main/docker-compose.yml
-certbot certonly --nginx -d <DOMAIN-NAME>
+certbot certonly --nginx -d [DOMAIN-NAME]
 ```
 
-Create a new configuration file in `/etc/nginx/sites-enabled/esmira.conf`:
-> [!NOTE]
-> Replace `<DOMAIN-NAME>` with your domain name and `<PORT>` with the external port number set in `docker-compose.yml`:
+#### Create a new configuration file in `/etc/nginx/sites-enabled/esmira.conf`
+(Replace `[DOMAIN-NAME]` with your domain name and `[PORT]` with the external port number set in `docker-compose.yml`):
 
 ```nginx
 server {
-    server_name <DOMAIN-NAME>;
+    server_name [DOMAIN-NAME];
     listen 443;
     listen [::]:443;
 
@@ -65,16 +64,16 @@ server {
         proxy_set_header X-Real-IP $remote_addr;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header X-Forwarded-Host $server_name;
-        proxy_pass http://127.0.0.1:<PORT>;
+        proxy_pass http://127.0.0.1:[PORT];
     }
     
-    ssl_certificate /etc/letsencrypt/live/<DOMAIN-NAME>/fullchain.pem;
-    ssl_certificate_key /etc/letsencrypt/live/<DOMAIN-NAME>/privkey.pem;
+    ssl_certificate /etc/letsencrypt/live/[DOMAIN-NAME]/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/[DOMAIN-NAME]/privkey.pem;
     include /etc/letsencrypt/options-ssl-nginx.conf;
     ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
 }
 server {
-    server_name <DOMAIN-NAME>;
+    server_name [DOMAIN-NAME];
     listen 80;
     listen [::]:80;
 
@@ -82,23 +81,22 @@ server {
 }
 ```
 
-Restart nginx:
+#### Restart nginx:
 ```shell
 service nginx restart
 ```
 
 
 ### Alternative B: Install the certificate inside the container
-Create a new file in `./esmira/sites-enabled/apache-ssl.conf`:
-> [!NOTE]
-> Replace `<DOMAIN-NAME>` with your domain name and `<YOUR-EMAIL>` with your email address:
+#### Create a new file in `./esmira/sites-enabled/apache-ssl.conf`
+(Replace `[DOMAIN-NAME]` with your domain name and `[YOUR-EMAIL]` with your email address):
 
 ```apacheconf
 # Used to send notifications if the renewal automation breaks
-ServerAdmin <YOUR-EMAIL>
+ServerAdmin [YOUR-EMAIL]
 
 # The primary domain name of the certificate.
-MDomain <DOMAIN-NAME> auto
+MDomain [DOMAIN-NAME] auto
 
 # This is your consent to Let's Encrypt's terms and conditions which is required.
 MDCertificateAgreement accepted
@@ -110,7 +108,7 @@ MDRequireHttps permanent
 Protocols h2 http/1.1 acme-tls/1
 
 <VirtualHost *:443>
-    ServerName <DOMAIN-NAME>
+    ServerName [DOMAIN-NAME]
     DocumentRoot /var/www/html
     SSLEngine on
 </VirtualHost>
