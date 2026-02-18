@@ -2,6 +2,7 @@
 
 The minimal requirements are:
 - PHP 7.4 or greater ([How to install PHP](https://www.php.net/manual/en/install.php)).
+- An enabled [php-zip extension](https://www.php.net/manual/en/intro.zip.php) (not enabled by default on PHP 8.2 and above).
 - PHP needs write access in the file system (which it usually has).
 - For an easy setup: Support for .htaccess files (You can read [this](Complete-the-setup#optional-steps-for-specific-server-setups) for a setup without .htaccess).
 
