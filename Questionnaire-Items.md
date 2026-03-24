@@ -72,6 +72,9 @@ Note that the item first tries to obtain the last known location from the Host O
 
 After a successful scan participants will see a button displaying their the found index at the specified resolution. When clicked this button opens the page https://wolf-h3-viewer.glitch.me/ in a browser, showing the found index (e.g., https://wolf-h3-viewer.glitch.me/?h3=891e33289a3ffff )
 
+### Noise level
+An item to measure the ambient noise level via the microphone. You can set the number of seconds the item should record. The result will be a root mean square value in dBFS (decibel full scale), with a minimum of -160 dBFS and a maximum value of 0 dBFS. The item will also calculate the RMS amplitude for each 1 second window, and report the minimum and maximum value (found in the data file as `[item name]~min` and `[item name]~max`).
+
 ### Number input
 An item where the participant can input a number (positive or negative). You can set if decimal numbers are allowed by ticking "Allow decimals".
 
