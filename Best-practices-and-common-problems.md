@@ -37,7 +37,7 @@ To catch problems early, we recommend participating in your own study on a regul
 #### Keep an eye on messages
 In our own studies, [messages](Anonymous-chat-messages) are used frequently by participants. Apart from answering questions which might arise, messages are also a good precursor for misconfigurations or other problems. If you get similar questions regularly, then your study design might not be clear enough, or maybe there are other problems that confuse your participants.
 
-## Common problems
+## Common problems and recommendations
 
 ### Schedules (e.g. notifications) are sometimes skipped on the first day
 When joining a study (or when schedules are reset), some schedules will be skipped on the first day. This happens when:
@@ -60,6 +60,61 @@ The general approach is rather to save data multiple times than not to save them
 
 ### What to do when there is an unexpected drop in filled-out questionnaires
 The first thing you should do is figure out why it happened: Check the [events log](Data-and-statistics#eventscsv) to see if you notice any irregularities. Are there no new entries at all? Then it might be [a server issue](#Data-is-not-saved). If your study uses invitations, do you see a lot of "invitation_missed" events (please be aware that this event is [less reliable on iOS](Smartphone-app-overview#time-of-execution))? If they happen with the same model, this might be an issue with a [specific model](Smartphone-app-overview#when-notifications-are-not-working). It could also be caused by a misconfiguration of your study. Check in [Availability and runtime](Availability-and-runtime) and in [Edit triggers](Edit-triggers) if everything is set up correctly. You can change the study settings afterwards, but if you want it to affect already existing participants, you also have to [increase the study version](Setting-up-studies#increase-the-study-version).
+
+### iOS users cannot see a specific item in their questionnaires.
+Android and iOS are very different operating systems. Therefore, some ESMira options are only available on Android (e.g., app usage) or iOS. To make this transparent, we have included small icons in the ESMira admin tool (crossed-out symbols for Android, iOS, and Web) next to each option whenever restrictions apply. If there are no icons, the feature can be used on all operating systems.
+
+### Data are not transferred from the apps to ESMira.
+The most common causes are certificate errors or an expired certificate.
+
+### Users cannot enroll in a study.
+This is probably caused by a server outage. If this poses a problem for your recruitment strategy (e.g., if you recruit all participants at once instead of on a rolling basis), consider using a fallback server.
+
+### Admin tool pages do not refresh.
+The admin tool is a web application, which means that the same restrictions that apply to web browsers also apply to the admin tool. Try performing a hard refresh in the browser or using incognito mode. ESMira is usually used with Google Chrome.
+
+### The QR code leads to an empty page or error message.
+You probably did not set the status of your project to “Study is published.” If you want to end recruitment for a study, do not use the option “Study is not published”; instead, use “Study is over.”
+
+### As a study author, I would like to avoid having participants enter our ESMira server address during the enrollment process.
+No problem. Simply use the QR code for recruitment. This code includes not only the specific study ID but also the server address of your individual ESMira instance.
+
+### Participants scan the QR code but only see the study-specific info page.
+ESMira is probably not installed. If ESMira is not installed, the QR code leads to the info page. If ESMira is installed, participants are automatically taken to the enrollment process when scanning the same QR code.
+Another advantage is that, if you use a fallback server, the QR code also includes the server address of the fallback server. With the QR-code-based enrollment process, you should always be on the safe side — which is why we recommend using it.
+
+### Clicking through all the menus in the admin tool feels cumbersome.
+Use the bookmark feature. For ease of use, all bookmarks are listed on the main page of the admin tool.
+
+### I want to reverse-code items.
+Use the “Calculate sum scores” menu, or use Merlin for more sophisticated calculations.
+
+### I changed the questionnaire, but participants say they still see the old version.
+You probably saved the questionnaire but did not increase the study version number. If the study version number is not increased, already-enrolled participants assume that the study has not changed and do not retrieve the new questionnaire from the server. Simply increase the version number, and within a couple of hours, all participants should have the new version.
+
+### Participants say the app crashes.
+In this case, participants will see a crash window. They should send us the error report by clicking the appropriate button. We can then review it and fix the bug, if it is indeed a bug.
+
+### Participants enter the access code manually in the app but see two studies instead of only one.
+Probable cause: someone else on your ESMira instance, or you yourself, is using the same access key for another study. Use a different access key or the QR code, which is always study-specific.
+
+### Participants say the app behaves strangely but does not crash.
+Participants can generate an error report themselves by going to the system menu in the top right corner and selecting “Send error report.” For reasons of transparency and anonymity, participants can review the entire error report before deciding whether they want to send it.
+
+### Some participants say they did not receive the latest version of our study.
+Participants can force ESMira to retrieve the latest study files from the server by opening the main menu of the ESMira app in the top right corner and selecting “Update studies.”
+
+### I sent a chat message to all participants, but for some participants, the message was still not delivered after a day.
+Probable cause: these participants may have already withdrawn from the study or uninstalled ESMira.
+
+### I have a micro-burst design with four weeks without any assessments. Now notifications are no longer sent.
+This is a general issue with smartphone apps. If apps are inactive for some time, the operating system assumes they are no longer being used and terminates the process. This means that ESMira is no longer running in the background and therefore cannot trigger notifications.
+This is not an ESMira-specific problem but rather a consequence of how smartphone operating systems work. We recommend using “silent questionnaires,” i.e., a questionnaire with a notification once a week that asks only a single question. This should be enough to prevent ESMira from being terminated by the operating system.
+
+### What is the best way to promote my study?
+This can be tricky because enrollment involves a two-step process: participants need to install the app and actively enroll in the study.
+When recruiting via email or similar channels, we recommend using the study-specific info page. This page guides participants through the enrollment process depending on the device they use to open it. For example, participants cannot scan a QR code with their smartphone if they have opened the info page on the same device.
+When using flyers or other printed materials, we recommend including both the QR code for the respective app stores and the study-specific QR code.
 
 
 ## My server is not working properly
