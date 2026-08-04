@@ -9,3 +9,4 @@ services:
       - ./apache_logs:/var/log/apache2/
       - ./esmira_data:/var/www/html/esmira_data
       - ./config:/var/www/html/backend/config/
+      - ./docker-entrypoint-dev.sh:/docker-entrypoint.sh

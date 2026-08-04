@@ -72,41 +72,57 @@ The server consists of:
 ESMira does not use an external database. All data is saved into a folder called _esmira_data_ and can be found in the _dist_ folder.
 
 
-### TLDR (summary)
+<details>
+<summary>TLDR (only shell commands)</summary>
 
-Install the server:
-1. Create [`esmira/docker-compose-dev.yml`](files/docker-compose-dev.yml)
-2. Run `npm install`
+Get server files:
+```shell
+git clone https://github.com/KL-Psychological-Methodology/ESMira-web
+cd ESMira-web
+mkdir esmira
+wget https://github.com/KL-Psychological-Methodology/ESMira/wiki/files/docker-compose-dev.yml esmira/docker-compose-dev.yml
+wget https://github.com/KL-Psychological-Methodology/ESMira/wiki/files/docker-entrypoint-dev.sh esmira/docker-entrypoint-dev.sh
+mkdir dist
+```
+> **Note**: If you are using Windows: `wget` has a slightly different syntax: Instead of `wget [url] [target]` you need to run `wget [url] -OutFile [target]`.
 
 Run the server:
-1. Apache server: `docker compose -f ./esmira/docker-compose-dev.yml up`
-2. ESMira: `npm run dev`
-3. Open `http://localhost/` in your browser.
+```shell
+docker compose -f ./esmira/docker-compose-dev.yml up -d
+npm install
+npm run dev
+```
+</details>
+
 
 ### Prerequisites
 
 * Node.js, which comes with npm and is used to build the project.
 * A webserver with PHP:
-  * (easiest) Either an apache web server via [Docker](https://www.docker.com/products/docker-desktop/)
+  * (easiest) Either an Apache web server via [Docker](https://www.docker.com/products/docker-desktop/)
   * or any web server with PHP (e.g. [XAMPP](https://www.apachefriends.org/de/index.html) on Windows).
 
 ### Getting started
 
 1. Download and install Node.js from <https://nodejs.org/en/>.
-2. Clone the project from <https://github.com/KL-Psychological-Methodology/ESMira-web> to a folder called ESMira-web (or anything you want).
+2. Clone the project from <https://github.com/KL-Psychological-Methodology/ESMira-web> to a folder called ESMira-web (or anything you want):
+   `git clone https://github.com/KL-Psychological-Methodology/ESMira-web`
 
 ### Create the docker compose file for the web server:
 _(Skip this step if you are using your own web server)_
 
-1. In the git directory (ESMira-web) create a subfolder called `esmira`
-2. Download [`docker-compose-dev.yml`](files/docker-compose-dev.yml) and save it to `esmira/docker-compose-dev.yml`:
+1. In the git directory (ESMira-web) create a subfolder called `esmira`.
+2. In the git directory (ESMira-web) create a subfolder called `dist` (the Dockerfile expects this folder to exist - which it will not until `npm run dev` is executed. So we just create it manually for now).
+3. Download [`docker-compose-dev.yml`](files/docker-compose-dev.yml) and save it to `esmira/docker-compose-dev.yml`.
+4. Download [`docker-entrypoint-dev.sh`](files/docker-entrypoint-dev.sh) and save it to `esmira/docker-entrypoint-dev.sh`.
 
-> **Note**: This docker compose file is very similar to the official one, except that it builds via the local Dockerfile instead of using a prebuilt image and also uses the local dist folder for its web folder to make sure the ESMira files can be changed on the fly.
+
+> **Note**: The docker compose file is very similar to the official one, except that it builds via the local Dockerfile instead of using a prebuilt image and also uses the local dist folder for its web folder to make sure the ESMira files can be changed on the fly.
 
 ### Run the web server:
 _(Skip this step if you are using your own web server)_
 
-Open a terminal, cd to your git directory (ESMira-web) and run: `docker compose -f ./esmira/docker-compose-dev.yml up`
+Open a terminal, cd to your git directory (ESMira-web) and run: `docker compose -f ./esmira/docker-compose-dev.yml up -d`
 > **Note**: Make sure the Docker service has been started on your system. Otherwise, you will get an error `error during connect`
 
 ### Build and run ESMira
