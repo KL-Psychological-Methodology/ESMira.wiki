@@ -7,7 +7,7 @@ The smartphone app (Android and iOS) is not bound to any webserver. This means t
 
 Follow this [Step-by-step-tutorial](Setting-up-a-server).
 
-Next, you should read [Conditions for using ESMira](Conditions-for-using-ESMira) and [The admin interface](The-admin-interface). Also, before you conduct your own study, have a look at [Best practices for ESMira studies](Best-practices-for-ESMira-studies).
+Next, you should read [Conditions for using ESMira](Conditions-for-using-ESMira) and [The admin interface](The-admin-interface). Also, before you conduct your own study, have a look at [Best practices and common problems](Best-practices-and-common-problems).
 
 
 ## Web panel
