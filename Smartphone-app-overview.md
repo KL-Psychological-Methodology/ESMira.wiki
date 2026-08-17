@@ -81,7 +81,7 @@ In theory, the background behavior of ESMira is very similar in iOS and Android.
 In iOS, it is not possible to remove notifications via app after they have been created.  
 
 ## Data collection
-All data collected by a study is stored on the phone. ESMira tries to upload new data immediately over a secured connection (HTTPS) and, if failed, retries every 3 hours. No data will not be removed from the phone until the study is completed, or the participant deletes the ESMira app.
+All data collected by a study is stored on the phone. ESMira tries to upload new data immediately over a secured connection (HTTPS) and, if failed, retries every 3 hours. Data will not be removed from the phone until the study is completed, or the participant deletes the ESMira app.
 
 ## Background Behaviour
 ESMira checks for messages, updates and uploads unsynced datasets every time the app is started.
